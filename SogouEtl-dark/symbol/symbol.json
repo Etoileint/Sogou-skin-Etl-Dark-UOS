@@ -1,0 +1,5622 @@
+[
+  {
+    "name": "三角形",
+    "symbol": "△"
+  },
+  {
+    "name": "倒三角形",
+    "symbol": "▽"
+  },
+  {
+    "name": "圆",
+    "symbol": "○"
+  },
+  {
+    "name": "菱形",
+    "symbol": "◇"
+  },
+  {
+    "name": "方框",
+    "symbol": "□"
+  },
+  {
+    "name": "五角星",
+    "symbol": "☆"
+  },
+  {
+    "name": "右三角",
+    "symbol": "▷"
+  },
+  {
+    "name": "左三角",
+    "symbol": "◁"
+  },
+  {
+    "name": "黑桃",
+    "symbol": "♤"
+  },
+  {
+    "name": "红桃",
+    "symbol": "♡"
+  },
+  {
+    "name": "方片",
+    "symbol": "♢"
+  },
+  {
+    "name": "梅花",
+    "symbol": "♧"
+  },
+  {
+    "name": "三角形",
+    "symbol": "▲"
+  },
+  {
+    "name": "倒三角形",
+    "symbol": "▼"
+  },
+  {
+    "name": "圆",
+    "symbol": "●"
+  },
+  {
+    "name": "菱形",
+    "symbol": "◆"
+  },
+  {
+    "name": "方框",
+    "symbol": "■"
+  },
+  {
+    "name": "五角星",
+    "symbol": "★"
+  },
+  {
+    "name": "右三角",
+    "symbol": "▶"
+  },
+  {
+    "name": "左三角",
+    "symbol": "◀"
+  },
+  {
+    "name": "黑桃",
+    "symbol": "♠"
+  },
+  {
+    "name": "红桃",
+    "symbol": "♥"
+  },
+  {
+    "name": "方片",
+    "symbol": "♦"
+  },
+  {
+    "name": "梅花",
+    "symbol": "♣"
+  },
+  {
+    "name": "太阳",
+    "symbol": "☼"
+  },
+  {
+    "name": "上弦月",
+    "symbol": "☽"
+  },
+  {
+    "name": "女",
+    "symbol": "♀"
+  },
+  {
+    "name": "笑脸",
+    "symbol": "☺"
+  },
+  {
+    "name": "对比度",
+    "symbol": "◐"
+  },
+  {
+    "name": "选中",
+    "symbol": "☑"
+  },
+  {
+    "name": "对",
+    "symbol": "√"
+  },
+  {
+    "name": "对",
+    "symbol": "✔"
+  },
+  {
+    "name": "左边",
+    "symbol": "☜"
+  },
+  {
+    "name": "上边",
+    "symbol": "☝"
+  },
+  {
+    "name": "右边",
+    "symbol": "☞"
+  },
+  {
+    "name": "上午",
+    "symbol": "㏂"
+  },
+  {
+    "name": "太阳",
+    "symbol": "☀"
+  },
+  {
+    "name": "下弦月",
+    "symbol": "☾"
+  },
+  {
+    "name": "男",
+    "symbol": "♂"
+  },
+  {
+    "name": "哭脸",
+    "symbol": "☹"
+  },
+  {
+    "name": "黑白圆",
+    "symbol": "◑"
+  },
+  {
+    "name": "复选",
+    "symbol": "☒"
+  },
+  {
+    "name": "错",
+    "symbol": "×"
+  },
+  {
+    "name": "错",
+    "symbol": "✘"
+  },
+  {
+    "name": "左边",
+    "symbol": "☚"
+  },
+  {
+    "name": "下边",
+    "symbol": "☟"
+  },
+  {
+    "name": "右边",
+    "symbol": "☛"
+  },
+  {
+    "name": "下午",
+    "symbol": "㏘"
+  },
+  {
+    "name": "点",
+    "symbol": "▪"
+  },
+  {
+    "name": "加重号",
+    "symbol": "•"
+  },
+  {
+    "name": "二点前导符",
+    "symbol": "‥"
+  },
+  {
+    "name": "省略号",
+    "symbol": "…"
+  },
+  {
+    "name": "下八分之一方块",
+    "symbol": "▁"
+  },
+  {
+    "name": "下四分之一方块",
+    "symbol": "▂"
+  },
+  {
+    "name": "下八分之三方块",
+    "symbol": "▃"
+  },
+  {
+    "name": "下半方块",
+    "symbol": "▄"
+  },
+  {
+    "name": "下八分之五方块",
+    "symbol": "▅"
+  },
+  {
+    "name": "下八分之七方块",
+    "symbol": "▆"
+  },
+  {
+    "name": "上八分之一方块",
+    "symbol": "▇"
+  },
+  {
+    "name": "完整方块",
+    "symbol": "█"
+  },
+  {
+    "name": "四点",
+    "symbol": "∷"
+  },
+  {
+    "name": "星",
+    "symbol": "※"
+  },
+  {
+    "name": "浅阴影",
+    "symbol": "░"
+  },
+  {
+    "name": "中阴影",
+    "symbol": "▒"
+  },
+  {
+    "name": "深阴影",
+    "symbol": "▓"
+  },
+  {
+    "name": "左八分之一方块",
+    "symbol": "▏"
+  },
+  {
+    "name": "左四分之一方块",
+    "symbol": "▎"
+  },
+  {
+    "name": "左八分之三方块",
+    "symbol": "▍"
+  },
+  {
+    "name": "左半方块",
+    "symbol": "▌"
+  },
+  {
+    "name": "左八分之五方块",
+    "symbol": "▋"
+  },
+  {
+    "name": "左四分之三方块",
+    "symbol": "▊"
+  },
+  {
+    "name": "左八分之七方块",
+    "symbol": "▉"
+  },
+  {
+    "name": "四分音符",
+    "symbol": "♩"
+  },
+  {
+    "name": "八分音符",
+    "symbol": "♪"
+  },
+  {
+    "name": "带梁八分音符",
+    "symbol": "♫"
+  },
+  {
+    "name": "带梁十六分音符",
+    "symbol": "♬"
+  },
+  {
+    "name": "小节",
+    "symbol": "§"
+  },
+  {
+    "name": "对角线方块",
+    "symbol": "〼"
+  },
+  {
+    "name": "同心圆",
+    "symbol": "◎"
+  },
+  {
+    "name": "货币占位符",
+    "symbol": "¤"
+  },
+  {
+    "name": "特殊符号",
+    "symbol": "۞"
+  },
+  {
+    "name": "录音版权",
+    "symbol": "℗"
+  },
+  {
+    "name": "注册商标",
+    "symbol": "®"
+  },
+  {
+    "name": "版权符号",
+    "symbol": "©"
+  },
+  {
+    "name": "降调",
+    "symbol": "♭"
+  },
+  {
+    "name": "升调",
+    "symbol": "♯"
+  },
+  {
+    "name": "自然调",
+    "symbol": "♮"
+  },
+  {
+    "name": "双竖线",
+    "symbol": "‖"
+  },
+  {
+    "name": "段落符号",
+    "symbol": "¶"
+  },
+  {
+    "name": "佛教",
+    "symbol": "卍"
+  },
+  {
+    "name": "纳粹 法西斯",
+    "symbol": "卐"
+  },
+  {
+    "name": "横杠",
+    "symbol": "▬"
+  },
+  {
+    "name": "中队委",
+    "symbol": "〓"
+  },
+  {
+    "name": "电话",
+    "symbol": "℡"
+  },
+  {
+    "name": "商标",
+    "symbol": "™"
+  },
+  {
+    "name": "公司",
+    "symbol": "㏇"
+  },
+  {
+    "name": "连接",
+    "symbol": "☌"
+  },
+  {
+    "name": "对立",
+    "symbol": "☍"
+  },
+  {
+    "name": "降交点",
+    "symbol": "☋"
+  },
+  {
+    "name": "升交点",
+    "symbol": "☊"
+  },
+  {
+    "name": "特殊符号",
+    "symbol": "㉿"
+  },
+  {
+    "name": "黑白三角",
+    "symbol": "◮"
+  },
+  {
+    "name": "黑白方块",
+    "symbol": "◪"
+  },
+  {
+    "name": "特殊符号",
+    "symbol": "◔"
+  },
+  {
+    "name": "特殊符号",
+    "symbol": "◕"
+  },
+  {
+    "name": "邮件",
+    "symbol": "@"
+  },
+  {
+    "name": "株式会社",
+    "symbol": "㈱"
+  },
+  {
+    "name": "号码",
+    "symbol": "№"
+  },
+  {
+    "name": "白羊座",
+    "symbol": "♈"
+  },
+  {
+    "name": "金牛座",
+    "symbol": "♉"
+  },
+  {
+    "name": "双子座",
+    "symbol": "♊"
+  },
+  {
+    "name": "巨蟹座",
+    "symbol": "♋"
+  },
+  {
+    "name": "狮子座",
+    "symbol": "♌"
+  },
+  {
+    "name": "天秤座",
+    "symbol": "♎"
+  },
+  {
+    "name": "天蝎座",
+    "symbol": "♏"
+  },
+  {
+    "name": "射手座",
+    "symbol": "♐"
+  },
+  {
+    "name": "摩羯座",
+    "symbol": "♑"
+  },
+  {
+    "name": "双鱼座",
+    "symbol": "♓"
+  },
+  {
+    "name": "水瓶座",
+    "symbol": "♒"
+  },
+  {
+    "name": "处女座",
+    "symbol": "♍"
+  },
+  {
+    "name": "左上箭头",
+    "symbol": "↖"
+  },
+  {
+    "name": "上箭头",
+    "symbol": "↑"
+  },
+  {
+    "name": "右上箭头",
+    "symbol": "↗"
+  },
+  {
+    "name": "网格方块",
+    "symbol": "▨"
+  },
+  {
+    "name": "十字网格",
+    "symbol": "▤"
+  },
+  {
+    "name": "斜线网格",
+    "symbol": "▧"
+  },
+  {
+    "name": "左上黑三角",
+    "symbol": "◤"
+  },
+  {
+    "name": "带圆圈的上",
+    "symbol": "㊤"
+  },
+  {
+    "name": "右上黑三角",
+    "symbol": "◥"
+  },
+  {
+    "name": "八卦巽",
+    "symbol": "☴"
+  },
+  {
+    "name": "八卦离",
+    "symbol": "☲"
+  },
+  {
+    "name": "八卦坤",
+    "symbol": "☷"
+  },
+  {
+    "name": "左箭头",
+    "symbol": "←"
+  },
+  {
+    "name": "带圆圈的正",
+    "symbol": "㊣"
+  },
+  {
+    "name": "右箭头",
+    "symbol": "→"
+  },
+  {
+    "name": "斜网格方块",
+    "symbol": "▩"
+  },
+  {
+    "name": "点网格",
+    "symbol": "▦"
+  },
+  {
+    "name": "横线网格",
+    "symbol": "▥"
+  },
+  {
+    "name": "带圆圈的左",
+    "symbol": "㊧"
+  },
+  {
+    "name": "带圆圈的中",
+    "symbol": "㊥"
+  },
+  {
+    "name": "带圆圈的右",
+    "symbol": "㊨"
+  },
+  {
+    "name": "八卦震",
+    "symbol": "☳"
+  },
+  {
+    "name": "太极",
+    "symbol": "☯"
+  },
+  {
+    "name": "八卦兑",
+    "symbol": "☱"
+  },
+  {
+    "name": "左下箭头",
+    "symbol": "↙"
+  },
+  {
+    "name": "下箭头",
+    "symbol": "↓"
+  },
+  {
+    "name": "右下箭头",
+    "symbol": "↘"
+  },
+  {
+    "name": "小方块",
+    "symbol": "▫"
+  },
+  {
+    "name": "菱形星",
+    "symbol": "◈"
+  },
+  {
+    "name": "网格菱形",
+    "symbol": "▣"
+  },
+  {
+    "name": "左下黑三角",
+    "symbol": "◣"
+  },
+  {
+    "name": "带圆圈的下",
+    "symbol": "㊦"
+  },
+  {
+    "name": "右下黑三角",
+    "symbol": "◢"
+  },
+  {
+    "name": "八卦艮",
+    "symbol": "☶"
+  },
+  {
+    "name": "八卦坎",
+    "symbol": "☵"
+  },
+  {
+    "name": "八卦乾",
+    "symbol": "☰"
+  },
+  {
+    "name": "上下箭头",
+    "symbol": "↕"
+  },
+  {
+    "name": "左右箭头",
+    "symbol": "↔"
+  },
+  {
+    "name": "右尖括号",
+    "symbol": "⊱"
+  },
+  {
+    "name": "比较符",
+    "symbol": "⋛"
+  },
+  {
+    "name": "右斜比较符",
+    "symbol": "⋌"
+  },
+  {
+    "name": "左比较符",
+    "symbol": "⋚"
+  },
+  {
+    "name": "左尖括号",
+    "symbol": "⊰"
+  },
+  {
+    "name": "非符号",
+    "symbol": "¬"
+  },
+  {
+    "name": "逻辑非",
+    "symbol": "￢"
+  },
+  {
+    "name": "上横线",
+    "symbol": "▔"
+  },
+  {
+    "name": "单匕首",
+    "symbol": "†"
+  },
+  {
+    "name": "双匕首",
+    "symbol": "‡"
+  },
+  {
+    "name": "星号",
+    "symbol": "*"
+  },
+  {
+    "name": "全角星号",
+    "symbol": "＊"
+  },
+  {
+    "name": "星形",
+    "symbol": "✲"
+  },
+  {
+    "name": "星形",
+    "symbol": "❈"
+  },
+  {
+    "name": "花形",
+    "symbol": "❉"
+  },
+  {
+    "name": "花形",
+    "symbol": "✿"
+  },
+  {
+    "name": "花形",
+    "symbol": "❀"
+  },
+  {
+    "name": "花形",
+    "symbol": "❃"
+  },
+  {
+    "name": "花形",
+    "symbol": "❁"
+  },
+  {
+    "name": "花形",
+    "symbol": "☸"
+  },
+  {
+    "name": "粗体乘号",
+    "symbol": "✖"
+  },
+  {
+    "name": "加号",
+    "symbol": "✚"
+  },
+  {
+    "name": "龙珠",
+    "symbol": "✪"
+  },
+  {
+    "name": "心形",
+    "symbol": "❤"
+  },
+  {
+    "name": "心形",
+    "symbol": "ღ"
+  },
+  {
+    "name": "心形",
+    "symbol": "❦"
+  },
+  {
+    "name": "心形",
+    "symbol": "❧"
+  },
+  {
+    "name": "路灯",
+    "symbol": "ி"
+  },
+  {
+    "name": "谢克尔符号",
+    "symbol": "₪"
+  },
+  {
+    "name": "铅笔",
+    "symbol": "✎"
+  },
+  {
+    "name": "手写",
+    "symbol": "✍"
+  },
+  {
+    "name": "剪刀手",
+    "symbol": "✌"
+  },
+  {
+    "name": "剪刀",
+    "symbol": "✁"
+  },
+  {
+    "name": "剪刀",
+    "symbol": "✄"
+  },
+  {
+    "name": "云",
+    "symbol": "☁"
+  },
+  {
+    "name": "雨伞",
+    "symbol": "☂"
+  },
+  {
+    "name": "雪人",
+    "symbol": "☃"
+  },
+  {
+    "name": "彗星",
+    "symbol": "☄"
+  },
+  {
+    "name": "温泉",
+    "symbol": "♨"
+  },
+  {
+    "name": "闪电",
+    "symbol": "☇"
+  },
+  {
+    "name": "雷电",
+    "symbol": "☈"
+  },
+  {
+    "name": "警告",
+    "symbol": "☡"
+  },
+  {
+    "name": "箭头",
+    "symbol": "➷"
+  },
+  {
+    "name": "虚十字",
+    "symbol": "⊹"
+  },
+  {
+    "name": "信封",
+    "symbol": "✉"
+  },
+  {
+    "name": "电话",
+    "symbol": "☏"
+  },
+  {
+    "name": "辐射警告符号",
+    "symbol": "☢"
+  },
+  {
+    "name": "生物危害标志",
+    "symbol": "☣"
+  },
+  {
+    "name": "危险符号（骷髅头）",
+    "symbol": "☠"
+  },
+  {
+    "name": "共产党",
+    "symbol": "☭"
+  },
+  {
+    "name": "国民党",
+    "symbol": "❂"
+  },
+  {
+    "name": "伊斯兰教（星月）",
+    "symbol": "☪"
+  },
+  {
+    "name": "和平符号",
+    "symbol": "☮"
+  },
+  {
+    "name": "日本工业标准",
+    "symbol": "〄"
+  },
+  {
+    "name": "箭",
+    "symbol": "➹"
+  },
+  {
+    "name": "耶路撒冷十字",
+    "symbol": "☩"
+  },
+  {
+    "name": "泰米尔语元音符号",
+    "symbol": "ஐ"
+  },
+  {
+    "name": "电话符号",
+    "symbol": "☎"
+  },
+  {
+    "name": "飞机",
+    "symbol": "✈"
+  },
+  {
+    "name": "邮筒符号",
+    "symbol": "〠"
+  },
+  {
+    "name": "墓碑",
+    "symbol": "۩"
+  },
+  {
+    "name": "十字架",
+    "symbol": "✙"
+  },
+  {
+    "name": "十字架",
+    "symbol": "✟"
+  },
+  {
+    "name": "墨丘利节杖",
+    "symbol": "☤"
+  },
+  {
+    "name": "古埃及十字架",
+    "symbol": "☥"
+  },
+  {
+    "name": "东正教十字",
+    "symbol": "☦"
+  },
+  {
+    "name": "凯乐符号",
+    "symbol": "☧"
+  },
+  {
+    "name": "洛林十字",
+    "symbol": "☨"
+  },
+  {
+    "name": "波斯象征",
+    "symbol": "☫"
+  },
+  {
+    "name": "太初之母",
+    "symbol": "☬"
+  },
+  {
+    "name": "国际象棋黑兵",
+    "symbol": "♟"
+  },
+  {
+    "name": "国际象棋白兵",
+    "symbol": "♙"
+  },
+  {
+    "name": "国际象棋黑车",
+    "symbol": "♜"
+  },
+  {
+    "name": "国际象棋白车",
+    "symbol": "♖"
+  },
+  {
+    "name": "国际象棋黑马",
+    "symbol": "♞"
+  },
+  {
+    "name": "国际象棋白马",
+    "symbol": "♘"
+  },
+  {
+    "name": "国际象棋黑象",
+    "symbol": "♝"
+  },
+  {
+    "name": "国际象棋白象",
+    "symbol": "♗"
+  },
+  {
+    "name": "国际象棋黑后",
+    "symbol": "♛"
+  },
+  {
+    "name": "国际象棋白后",
+    "symbol": "♕"
+  },
+  {
+    "name": "国际象棋黑王",
+    "symbol": "♚"
+  },
+  {
+    "name": "国际象棋白王",
+    "symbol": "♔"
+  },
+  {
+    "name": "逗号",
+    "symbol": "，"
+  },
+  {
+    "name": "句号",
+    "symbol": "。"
+  },
+  {
+    "name": "问号",
+    "symbol": "？"
+  },
+  {
+    "name": "感叹号",
+    "symbol": "！"
+  },
+  {
+    "name": "冒号",
+    "symbol": "："
+  },
+  {
+    "name": "分号",
+    "symbol": "；"
+  },
+  {
+    "name": "间隔号",
+    "symbol": "·"
+  },
+  {
+    "name": "省略号",
+    "symbol": "…"
+  },
+  {
+    "name": "波浪线",
+    "symbol": "~"
+  },
+  {
+    "name": "与符号",
+    "symbol": "&"
+  },
+  {
+    "name": "At符号",
+    "symbol": "@"
+  },
+  {
+    "name": "数字标记",
+    "symbol": "#"
+  },
+  {
+    "name": "英文逗号",
+    "symbol": ","
+  },
+  {
+    "name": "英文句号",
+    "symbol": "."
+  },
+  {
+    "name": "英文问号",
+    "symbol": "?"
+  },
+  {
+    "name": "英文感叹号",
+    "symbol": "!"
+  },
+  {
+    "name": "英文冒号",
+    "symbol": ":"
+  },
+  {
+    "name": "英文分号",
+    "symbol": ";"
+  },
+  {
+    "name": "顿号",
+    "symbol": "、"
+  },
+  {
+    "name": "省略号",
+    "symbol": "……"
+  },
+  {
+    "name": "全角长波浪线",
+    "symbol": "～"
+  },
+  {
+    "name": "全角与符号",
+    "symbol": "＆"
+  },
+  {
+    "name": "全角At符号",
+    "symbol": "＠"
+  },
+  {
+    "name": "全角数字标记",
+    "symbol": "＃"
+  },
+  {
+    "name": "左双引号",
+    "symbol": "“"
+  },
+  {
+    "name": "右双引号",
+    "symbol": "”"
+  },
+  {
+    "name": "左单引号",
+    "symbol": "‘"
+  },
+  {
+    "name": "右单引号",
+    "symbol": "’"
+  },
+  {
+    "name": "直式左双引号",
+    "symbol": "〝"
+  },
+  {
+    "name": "直式右双引号",
+    "symbol": "〞"
+  },
+  {
+    "name": "英文半角引号",
+    "symbol": "&quot;"
+  },
+  {
+    "name": "英文半角单引号",
+    "symbol": "'"
+  },
+  {
+    "name": "英文全角双引号",
+    "symbol": "＂"
+  },
+  {
+    "name": "英文全角单引号",
+    "symbol": "＇"
+  },
+  {
+    "name": "撇号",
+    "symbol": "´"
+  },
+  {
+    "name": "全角撇号",
+    "symbol": "＇"
+  },
+  {
+    "name": "左圆括号",
+    "symbol": "("
+  },
+  {
+    "name": "右圆括号",
+    "symbol": ")"
+  },
+  {
+    "name": "左方头括号",
+    "symbol": "【"
+  },
+  {
+    "name": "右方头括号",
+    "symbol": "】"
+  },
+  {
+    "name": "左书名号",
+    "symbol": "《"
+  },
+  {
+    "name": "右书名号",
+    "symbol": "》"
+  },
+  {
+    "name": "全角左尖括号",
+    "symbol": "＜"
+  },
+  {
+    "name": "全角右尖括号",
+    "symbol": "＞"
+  },
+  {
+    "name": "左龟壳型括号",
+    "symbol": "﹝"
+  },
+  {
+    "name": "右龟壳型括号",
+    "symbol": "﹞"
+  },
+  {
+    "name": "英文左尖括号",
+    "symbol": "<"
+  },
+  {
+    "name": "英文右尖括号",
+    "symbol": ">"
+  },
+  {
+    "name": "英文左圆括号",
+    "symbol": "("
+  },
+  {
+    "name": "英文右圆括号",
+    "symbol": ")"
+  },
+  {
+    "name": "英文左方括号",
+    "symbol": "["
+  },
+  {
+    "name": "英文右方括号",
+    "symbol": "]"
+  },
+  {
+    "name": "左双角括号",
+    "symbol": "«"
+  },
+  {
+    "name": "右双角括号",
+    "symbol": "»"
+  },
+  {
+    "name": "左单角括号",
+    "symbol": "‹"
+  },
+  {
+    "name": "右单角括号",
+    "symbol": "›"
+  },
+  {
+    "name": "全角左龟壳型括号",
+    "symbol": "〔"
+  },
+  {
+    "name": "全角右龟壳型括号",
+    "symbol": "〕"
+  },
+  {
+    "name": "左单书名号",
+    "symbol": "〈"
+  },
+  {
+    "name": "右单书名号",
+    "symbol": "〉"
+  },
+  {
+    "name": "左花括号",
+    "symbol": "{"
+  },
+  {
+    "name": "右花括号",
+    "symbol": "}"
+  },
+  {
+    "name": "全角左方括号",
+    "symbol": "［"
+  },
+  {
+    "name": "全角右方括号",
+    "symbol": "］"
+  },
+  {
+    "name": "左直角引号",
+    "symbol": "「"
+  },
+  {
+    "name": "右直角引号",
+    "symbol": "」"
+  },
+  {
+    "name": "全角左花括号",
+    "symbol": "｛"
+  },
+  {
+    "name": "全角右花括号",
+    "symbol": "｝"
+  },
+  {
+    "name": "左双空心括号",
+    "symbol": "〖"
+  },
+  {
+    "name": "右双空心括号",
+    "symbol": "〗"
+  },
+  {
+    "name": "左空心书名号",
+    "symbol": "『"
+  },
+  {
+    "name": "右空心书名号",
+    "symbol": "』"
+  },
+  {
+    "name": "垂直左圆弯括号",
+    "symbol": "︵"
+  },
+  {
+    "name": "垂直左花形括号",
+    "symbol": "︷"
+  },
+  {
+    "name": "垂直左龟壳型括号",
+    "symbol": "︹"
+  },
+  {
+    "name": "垂直左尖括号",
+    "symbol": "︿"
+  },
+  {
+    "name": "垂直左双尖括号",
+    "symbol": "︽"
+  },
+  {
+    "name": "垂直左角括号",
+    "symbol": "﹁"
+  },
+  {
+    "name": "垂直左空心角括号",
+    "symbol": "﹃"
+  },
+  {
+    "name": "垂直左实心角括号",
+    "symbol": "︻"
+  },
+  {
+    "name": "垂直左空心角括号",
+    "symbol": "︗"
+  },
+  {
+    "name": "斜线",
+    "symbol": "／"
+  },
+  {
+    "name": "竖线",
+    "symbol": "｜"
+  },
+  {
+    "name": "反斜杠",
+    "symbol": "＼"
+  },
+  {
+    "name": "垂直右弯括号",
+    "symbol": "︶"
+  },
+  {
+    "name": "垂直右花形括号",
+    "symbol": "︸"
+  },
+  {
+    "name": "垂直右龟壳型括号",
+    "symbol": "︺"
+  },
+  {
+    "name": "垂直右斜括号",
+    "symbol": "﹀"
+  },
+  {
+    "name": "垂直右双斜括号",
+    "symbol": "︾"
+  },
+  {
+    "name": "垂直右直角弯括号",
+    "symbol": "﹂"
+  },
+  {
+    "name": "垂直右方弯括号",
+    "symbol": "﹄"
+  },
+  {
+    "name": "垂直右粗括号",
+    "symbol": "︼"
+  },
+  {
+    "name": "垂直右上直角括号",
+    "symbol": "︘"
+  },
+  {
+    "name": "全角斜杠",
+    "symbol": "／"
+  },
+  {
+    "name": "全角竖线",
+    "symbol": "｜"
+  },
+  {
+    "name": "全角反斜杠",
+    "symbol": "＼"
+  },
+  {
+    "name": "下横杠",
+    "symbol": "_"
+  },
+  {
+    "name": "全角下横线",
+    "symbol": "＿"
+  },
+  {
+    "name": "波浪下横线",
+    "symbol": "﹏"
+  },
+  {
+    "name": "虚线下划线",
+    "symbol": "﹍"
+  },
+  {
+    "name": "中心线下横线",
+    "symbol": "﹎"
+  },
+  {
+    "name": "抑音符",
+    "symbol": "`"
+  },
+  {
+    "name": "间断线",
+    "symbol": "¦"
+  },
+  {
+    "name": "倒感叹号",
+    "symbol": "¡"
+  },
+  {
+    "name": "抑扬符",
+    "symbol": "^"
+  },
+  {
+    "name": "连字符",
+    "symbol": "-"
+  },
+  {
+    "name": "分音符",
+    "symbol": "¨"
+  },
+  {
+    "name": "锐音符",
+    "symbol": "ˊ"
+  },
+  {
+    "name": "上横杠",
+    "symbol": "¯"
+  },
+  {
+    "name": "全角上横线",
+    "symbol": "￣"
+  },
+  {
+    "name": "波浪上横线",
+    "symbol": "﹋"
+  },
+  {
+    "name": "虚线上横线",
+    "symbol": "﹉"
+  },
+  {
+    "name": "中心线上横线",
+    "symbol": "﹊"
+  },
+  {
+    "name": "全角抑音符",
+    "symbol": "ˋ"
+  },
+  {
+    "name": "波浪竖线",
+    "symbol": "︴"
+  },
+  {
+    "name": "倒问号",
+    "symbol": "¿"
+  },
+  {
+    "name": "抑音符号",
+    "symbol": "ˇ"
+  },
+  {
+    "name": "全角空格",
+    "symbol": "空"
+  },
+  {
+    "name": "数字序号1",
+    "symbol": "①"
+  },
+  {
+    "name": "数字序号2",
+    "symbol": "②"
+  },
+  {
+    "name": "数字序号3",
+    "symbol": "③"
+  },
+  {
+    "name": "数字序号4",
+    "symbol": "④"
+  },
+  {
+    "name": "数字序号5",
+    "symbol": "⑤"
+  },
+  {
+    "name": "数字序号6",
+    "symbol": "⑥"
+  },
+  {
+    "name": "数字序号7",
+    "symbol": "⑦"
+  },
+  {
+    "name": "数字序号8",
+    "symbol": "⑧"
+  },
+  {
+    "name": "数字序号9",
+    "symbol": "⑨"
+  },
+  {
+    "name": "数字序号10",
+    "symbol": "⑩"
+  },
+  {
+    "name": "数字序号11",
+    "symbol": "⑪"
+  },
+  {
+    "name": "数字序号12",
+    "symbol": "⑫"
+  },
+  {
+    "name": "数字序号13",
+    "symbol": "⑬"
+  },
+  {
+    "name": "数字序号14",
+    "symbol": "⑭"
+  },
+  {
+    "name": "数字序号15",
+    "symbol": "⑮"
+  },
+  {
+    "name": "数字序号16",
+    "symbol": "⑯"
+  },
+  {
+    "name": "数字序号17",
+    "symbol": "⑰"
+  },
+  {
+    "name": "数字序号18",
+    "symbol": "⑱"
+  },
+  {
+    "name": "数字序号19",
+    "symbol": "⑲"
+  },
+  {
+    "name": "数字序号20",
+    "symbol": "⑳"
+  },
+  {
+    "name": "数字序号1",
+    "symbol": "⑴"
+  },
+  {
+    "name": "数字序号2",
+    "symbol": "⑵"
+  },
+  {
+    "name": "数字序号3",
+    "symbol": "⑶"
+  },
+  {
+    "name": "数字序号4",
+    "symbol": "⑷"
+  },
+  {
+    "name": "数字序号5",
+    "symbol": "⑸"
+  },
+  {
+    "name": "数字序号6",
+    "symbol": "⑹"
+  },
+  {
+    "name": "数字序号7",
+    "symbol": "⑺"
+  },
+  {
+    "name": "数字序号8",
+    "symbol": "⑻"
+  },
+  {
+    "name": "数字序号9",
+    "symbol": "⑼"
+  },
+  {
+    "name": "数字序号10",
+    "symbol": "⑽"
+  },
+  {
+    "name": "数字序号11",
+    "symbol": "⑾"
+  },
+  {
+    "name": "数字序号12",
+    "symbol": "⑿"
+  },
+  {
+    "name": "数字序号13",
+    "symbol": "⒀"
+  },
+  {
+    "name": "数字序号14",
+    "symbol": "⒁"
+  },
+  {
+    "name": "数字序号15",
+    "symbol": "⒂"
+  },
+  {
+    "name": "数字序号16",
+    "symbol": "⒃"
+  },
+  {
+    "name": "数字序号17",
+    "symbol": "⒄"
+  },
+  {
+    "name": "数字序号18",
+    "symbol": "⒅"
+  },
+  {
+    "name": "数字序号19",
+    "symbol": "⒆"
+  },
+  {
+    "name": "数字序号20",
+    "symbol": "⒇"
+  },
+  {
+    "name": "数字序号1",
+    "symbol": "⒈"
+  },
+  {
+    "name": "数字序号2",
+    "symbol": "⒉"
+  },
+  {
+    "name": "数字序号3",
+    "symbol": "⒊"
+  },
+  {
+    "name": "数字序号4",
+    "symbol": "⒋"
+  },
+  {
+    "name": "数字序号5",
+    "symbol": "⒌"
+  },
+  {
+    "name": "数字序号6",
+    "symbol": "⒍"
+  },
+  {
+    "name": "数字序号7",
+    "symbol": "⒎"
+  },
+  {
+    "name": "数字序号8",
+    "symbol": "⒏"
+  },
+  {
+    "name": "数字序号9",
+    "symbol": "⒐"
+  },
+  {
+    "name": "数字序号10",
+    "symbol": "⒑"
+  },
+  {
+    "name": "数字序号11",
+    "symbol": "⒒"
+  },
+  {
+    "name": "数字序号12",
+    "symbol": "⒓"
+  },
+  {
+    "name": "数字序号13",
+    "symbol": "⒔"
+  },
+  {
+    "name": "数字序号14",
+    "symbol": "⒕"
+  },
+  {
+    "name": "数字序号15",
+    "symbol": "⒖"
+  },
+  {
+    "name": "数字序号16",
+    "symbol": "⒗"
+  },
+  {
+    "name": "数字序号17",
+    "symbol": "⒘"
+  },
+  {
+    "name": "数字序号18",
+    "symbol": "⒙"
+  },
+  {
+    "name": "数字序号19",
+    "symbol": "⒚"
+  },
+  {
+    "name": "数字序号20",
+    "symbol": "⒛"
+  },
+  {
+    "name": "大写罗马数字1",
+    "symbol": "Ⅰ"
+  },
+  {
+    "name": "大写罗马数字2",
+    "symbol": "Ⅱ"
+  },
+  {
+    "name": "大写罗马数字3",
+    "symbol": "Ⅲ"
+  },
+  {
+    "name": "大写罗马数字4",
+    "symbol": "Ⅳ"
+  },
+  {
+    "name": "大写罗马数字5",
+    "symbol": "Ⅴ"
+  },
+  {
+    "name": "大写罗马数字6",
+    "symbol": "Ⅵ"
+  },
+  {
+    "name": "大写罗马数字7",
+    "symbol": "Ⅶ"
+  },
+  {
+    "name": "大写罗马数字8",
+    "symbol": "Ⅷ"
+  },
+  {
+    "name": "大写罗马数字9",
+    "symbol": "Ⅸ"
+  },
+  {
+    "name": "大写罗马数字10",
+    "symbol": "Ⅹ"
+  },
+  {
+    "name": "大写罗马数字11",
+    "symbol": "Ⅺ"
+  },
+  {
+    "name": "大写罗马数字12",
+    "symbol": "Ⅻ"
+  },
+  {
+    "name": "小写罗马数字1",
+    "symbol": "ⅰ"
+  },
+  {
+    "name": "小写罗马数字2",
+    "symbol": "ⅱ"
+  },
+  {
+    "name": "小写罗马数字3",
+    "symbol": "ⅲ"
+  },
+  {
+    "name": "小写罗马数字4",
+    "symbol": "ⅳ"
+  },
+  {
+    "name": "小写罗马数字5",
+    "symbol": "ⅴ"
+  },
+  {
+    "name": "小写罗马数字6",
+    "symbol": "ⅵ"
+  },
+  {
+    "name": "小写罗马数字7",
+    "symbol": "ⅶ"
+  },
+  {
+    "name": "小写罗马数字8",
+    "symbol": "ⅷ"
+  },
+  {
+    "name": "小写罗马数字9",
+    "symbol": "ⅸ"
+  },
+  {
+    "name": "小写罗马数字10",
+    "symbol": "ⅹ"
+  },
+  {
+    "name": "序号1",
+    "symbol": "❶"
+  },
+  {
+    "name": "序号2",
+    "symbol": "❷"
+  },
+  {
+    "name": "序号3",
+    "symbol": "❸"
+  },
+  {
+    "name": "序号4",
+    "symbol": "❹"
+  },
+  {
+    "name": "序号5",
+    "symbol": "❺"
+  },
+  {
+    "name": "序号6",
+    "symbol": "❻"
+  },
+  {
+    "name": "序号7",
+    "symbol": "❼"
+  },
+  {
+    "name": "序号8",
+    "symbol": "❽"
+  },
+  {
+    "name": "序号9",
+    "symbol": "❾"
+  },
+  {
+    "name": "序号10",
+    "symbol": "❿"
+  },
+  {
+    "name": "序号一",
+    "symbol": "㈠"
+  },
+  {
+    "name": "序号二",
+    "symbol": "㈡"
+  },
+  {
+    "name": "序号三",
+    "symbol": "㈢"
+  },
+  {
+    "name": "序号四",
+    "symbol": "㈣"
+  },
+  {
+    "name": "序号五",
+    "symbol": "㈤"
+  },
+  {
+    "name": "序号六",
+    "symbol": "㈥"
+  },
+  {
+    "name": "序号七",
+    "symbol": "㈦"
+  },
+  {
+    "name": "序号八",
+    "symbol": "㈧"
+  },
+  {
+    "name": "序号九",
+    "symbol": "㈨"
+  },
+  {
+    "name": "序号十",
+    "symbol": "㈩"
+  },
+  {
+    "name": "加",
+    "symbol": "﹢"
+  },
+  {
+    "name": "减",
+    "symbol": "﹣"
+  },
+  {
+    "name": "乘",
+    "symbol": "·"
+  },
+  {
+    "name": "除",
+    "symbol": "/"
+  },
+  {
+    "name": "等于",
+    "symbol": "="
+  },
+  {
+    "name": "小于",
+    "symbol": "﹤"
+  },
+  {
+    "name": "大于",
+    "symbol": "﹥"
+  },
+  {
+    "name": "小于等于",
+    "symbol": "≦"
+  },
+  {
+    "name": "大于等于",
+    "symbol": "≧"
+  },
+  {
+    "name": "不小于",
+    "symbol": "≮"
+  },
+  {
+    "name": "不大于",
+    "symbol": "≯"
+  },
+  {
+    "name": "恒等于",
+    "symbol": "≡"
+  },
+  {
+    "name": "加",
+    "symbol": "＋"
+  },
+  {
+    "name": "减",
+    "symbol": "－"
+  },
+  {
+    "name": "乘",
+    "symbol": "×"
+  },
+  {
+    "name": "除",
+    "symbol": "÷"
+  },
+  {
+    "name": "等于",
+    "symbol": "＝"
+  },
+  {
+    "name": "小于",
+    "symbol": "＜"
+  },
+  {
+    "name": "大于",
+    "symbol": "＞"
+  },
+  {
+    "name": "小于等于",
+    "symbol": "≤"
+  },
+  {
+    "name": "大于等于",
+    "symbol": "≥"
+  },
+  {
+    "name": "约等于",
+    "symbol": "≈"
+  },
+  {
+    "name": "趋近于",
+    "symbol": "≒"
+  },
+  {
+    "name": "不等于",
+    "symbol": "≠"
+  },
+  {
+    "name": "正",
+    "symbol": "﹢"
+  },
+  {
+    "name": "负",
+    "symbol": "﹣"
+  },
+  {
+    "name": "正负",
+    "symbol": "±"
+  },
+  {
+    "name": "比",
+    "symbol": "∶"
+  },
+  {
+    "name": "因为",
+    "symbol": "∵"
+  },
+  {
+    "name": "所以",
+    "symbol": "∴"
+  },
+  {
+    "name": "比例",
+    "symbol": "∷"
+  },
+  {
+    "name": "对数",
+    "symbol": "㏒"
+  },
+  {
+    "name": "自然对数",
+    "symbol": "㏑"
+  },
+  {
+    "name": "求和",
+    "symbol": "∑"
+  },
+  {
+    "name": "求积",
+    "symbol": "∏"
+  },
+  {
+    "name": "空集",
+    "symbol": "∅"
+  },
+  {
+    "name": "正比",
+    "symbol": "∝"
+  },
+  {
+    "name": "相似",
+    "symbol": "∽"
+  },
+  {
+    "name": "属于",
+    "symbol": "∈"
+  },
+  {
+    "name": "交集",
+    "symbol": "∩"
+  },
+  {
+    "name": "逻辑与",
+    "symbol": "∧"
+  },
+  {
+    "name": "同或",
+    "symbol": "⊙"
+  },
+  {
+    "name": "圆弧符号",
+    "symbol": "⌒"
+  },
+  {
+    "name": "平行于",
+    "symbol": "∥"
+  },
+  {
+    "name": "直角符号",
+    "symbol": "∟"
+  },
+  {
+    "name": "除",
+    "symbol": "∣"
+  },
+  {
+    "name": "偏微分",
+    "symbol": "∂"
+  },
+  {
+    "name": "增量",
+    "symbol": "∆"
+  },
+  {
+    "name": "无穷大",
+    "symbol": "∞"
+  },
+  {
+    "name": "全等于",
+    "symbol": "≌"
+  },
+  {
+    "name": "不属于",
+    "symbol": "∉"
+  },
+  {
+    "name": "并集",
+    "symbol": "∪"
+  },
+  {
+    "name": "逻辑或",
+    "symbol": "∨"
+  },
+  {
+    "name": "异或运算符",
+    "symbol": "⊕"
+  },
+  {
+    "name": "三角形符号",
+    "symbol": "⊿"
+  },
+  {
+    "name": "垂直符号",
+    "symbol": "⊥"
+  },
+  {
+    "name": "角度符号",
+    "symbol": "∠"
+  },
+  {
+    "name": "积分符号",
+    "symbol": "∫"
+  },
+  {
+    "name": "双重积分",
+    "symbol": "∬"
+  },
+  {
+    "name": "三重积分",
+    "symbol": "∭"
+  },
+  {
+    "name": "百分号",
+    "symbol": "%"
+  },
+  {
+    "name": "千分号",
+    "symbol": "‰"
+  },
+  {
+    "name": "全角百分号",
+    "symbol": "％"
+  },
+  {
+    "name": "零次方",
+    "symbol": "º"
+  },
+  {
+    "name": "一次方",
+    "symbol": "¹"
+  },
+  {
+    "name": "平方",
+    "symbol": "²"
+  },
+  {
+    "name": "立方",
+    "symbol": "³"
+  },
+  {
+    "name": "n次方",
+    "symbol": "ⁿ"
+  },
+  {
+    "name": "期票",
+    "symbol": "℅"
+  },
+  {
+    "name": "曲线积分",
+    "symbol": "∮"
+  },
+  {
+    "name": "面积分",
+    "symbol": "∯"
+  },
+  {
+    "name": "体积分",
+    "symbol": "∰"
+  },
+  {
+    "name": "下标1",
+    "symbol": "₁"
+  },
+  {
+    "name": "下标2",
+    "symbol": "₂"
+  },
+  {
+    "name": "下标3",
+    "symbol": "₃"
+  },
+  {
+    "name": "二分之一",
+    "symbol": "½"
+  },
+  {
+    "name": "三分之一",
+    "symbol": "⅓"
+  },
+  {
+    "name": "三分之二",
+    "symbol": "⅔"
+  },
+  {
+    "name": "四分之一",
+    "symbol": "¼"
+  },
+  {
+    "name": "四分之三",
+    "symbol": "¾"
+  },
+  {
+    "name": "度",
+    "symbol": "°"
+  },
+  {
+    "name": "摄氏度",
+    "symbol": "℃"
+  },
+  {
+    "name": "华氏度",
+    "symbol": "℉"
+  },
+  {
+    "name": "单位",
+    "symbol": "〒"
+  },
+  {
+    "name": "毫克",
+    "symbol": "㎎"
+  },
+  {
+    "name": "千克",
+    "symbol": "㎏"
+  },
+  {
+    "name": "微米",
+    "symbol": "μm"
+  },
+  {
+    "name": "毫米",
+    "symbol": "㎜"
+  },
+  {
+    "name": "厘米",
+    "symbol": "㎝"
+  },
+  {
+    "name": "千米",
+    "symbol": "㎞"
+  },
+  {
+    "name": "分符号",
+    "symbol": "′"
+  },
+  {
+    "name": "人民币",
+    "symbol": "¥"
+  },
+  {
+    "name": "美元",
+    "symbol": "$"
+  },
+  {
+    "name": "欧元",
+    "symbol": "€"
+  },
+  {
+    "name": "泰铢",
+    "symbol": "฿"
+  },
+  {
+    "name": "马克",
+    "symbol": "￡"
+  },
+  {
+    "name": "平方米",
+    "symbol": "㎡"
+  },
+  {
+    "name": "立方米",
+    "symbol": "m³"
+  },
+  {
+    "name": "立方厘米",
+    "symbol": "㏄"
+  },
+  {
+    "name": "毫升",
+    "symbol": "ml"
+  },
+  {
+    "name": "摩尔",
+    "symbol": "mol"
+  },
+  {
+    "name": "密耳",
+    "symbol": "㏕"
+  },
+  {
+    "name": "秒",
+    "symbol": "″"
+  },
+  {
+    "name": "日元",
+    "symbol": "￥"
+  },
+  {
+    "name": "英镑",
+    "symbol": "£"
+  },
+  {
+    "name": "美分",
+    "symbol": "￠"
+  },
+  {
+    "name": "单位",
+    "symbol": "₠"
+  },
+  {
+    "name": "大写Alpha",
+    "symbol": "Α"
+  },
+  {
+    "name": "大写Beta",
+    "symbol": "Β"
+  },
+  {
+    "name": "大写Gamma",
+    "symbol": "Γ"
+  },
+  {
+    "name": "大写Delta",
+    "symbol": "Δ"
+  },
+  {
+    "name": "大写Epsilon",
+    "symbol": "Ε"
+  },
+  {
+    "name": "大写Zeta",
+    "symbol": "Ζ"
+  },
+  {
+    "name": "大写Eta",
+    "symbol": "Η"
+  },
+  {
+    "name": "大写Theta",
+    "symbol": "Θ"
+  },
+  {
+    "name": "大写Iota",
+    "symbol": "Ι"
+  },
+  {
+    "name": "大写Kappa",
+    "symbol": "Κ"
+  },
+  {
+    "name": "大写Lambda",
+    "symbol": "Λ"
+  },
+  {
+    "name": "大写Mu",
+    "symbol": "Μ"
+  },
+  {
+    "name": "大写Nu",
+    "symbol": "Ν"
+  },
+  {
+    "name": "大写Xi",
+    "symbol": "Ξ"
+  },
+  {
+    "name": "大写Omicron",
+    "symbol": "Ο"
+  },
+  {
+    "name": "大写Pi",
+    "symbol": "Π"
+  },
+  {
+    "name": "大写Rho",
+    "symbol": "Ρ"
+  },
+  {
+    "name": "大写Sigma",
+    "symbol": "Σ"
+  },
+  {
+    "name": "大写Tau",
+    "symbol": "Τ"
+  },
+  {
+    "name": "大写Upsilon",
+    "symbol": "Υ"
+  },
+  {
+    "name": "大写Phi",
+    "symbol": "Φ"
+  },
+  {
+    "name": "大写Chi",
+    "symbol": "Χ"
+  },
+  {
+    "name": "大写Psi",
+    "symbol": "Ψ"
+  },
+  {
+    "name": "大写Omega",
+    "symbol": "Ω"
+  },
+  {
+    "name": "小写Alpha",
+    "symbol": "α"
+  },
+  {
+    "name": "小写Beta",
+    "symbol": "β"
+  },
+  {
+    "name": "小写Gamma",
+    "symbol": "γ"
+  },
+  {
+    "name": "小写Delta",
+    "symbol": "δ"
+  },
+  {
+    "name": "小写Epsilon",
+    "symbol": "ε"
+  },
+  {
+    "name": "小写Zeta",
+    "symbol": "ζ"
+  },
+  {
+    "name": "小写Eta",
+    "symbol": "η"
+  },
+  {
+    "name": "小写Theta",
+    "symbol": "θ"
+  },
+  {
+    "name": "小写Iota",
+    "symbol": "ι"
+  },
+  {
+    "name": "小写Kappa",
+    "symbol": "κ"
+  },
+  {
+    "name": "小写Lambda",
+    "symbol": "λ"
+  },
+  {
+    "name": "小写Mu",
+    "symbol": "μ"
+  },
+  {
+    "name": "小写Nu",
+    "symbol": "ν"
+  },
+  {
+    "name": "小写Xi",
+    "symbol": "ξ"
+  },
+  {
+    "name": "小写Omicron",
+    "symbol": "ο"
+  },
+  {
+    "name": "小写Pi",
+    "symbol": "π"
+  },
+  {
+    "name": "小写Rho",
+    "symbol": "ρ"
+  },
+  {
+    "name": "小写Sigma",
+    "symbol": "σ"
+  },
+  {
+    "name": "小写Tau",
+    "symbol": "τ"
+  },
+  {
+    "name": "小写Upsilon",
+    "symbol": "υ"
+  },
+  {
+    "name": "小写Phi",
+    "symbol": "φ"
+  },
+  {
+    "name": "小写Chi",
+    "symbol": "χ"
+  },
+  {
+    "name": "小写Psi",
+    "symbol": "ψ"
+  },
+  {
+    "name": "小写Omega",
+    "symbol": "ω"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "À"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Á"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Â"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Ã"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Ä"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Å"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Æ"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Ç"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "È"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "É"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Ê"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Ë"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Ì"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Í"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Î"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Ï"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Ð"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Ñ"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Ò"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Ó"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Ô"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Õ"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Ö"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Ø"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Ù"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Ú"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Û"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Ü"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Ý"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Þ"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Š"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Ÿ"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "Œ"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "à"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "á"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "â"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "ã"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "ä"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "å"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "æ"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "ç"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "è"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "é"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "ê"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "ë"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "ì"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "í"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "î"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "ï"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "ð"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "ñ"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "ò"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "ó"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "õ"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "ô"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "ö"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "ø"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "ù"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "ú"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "û"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "ü"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "ý"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "þ"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "š"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "ÿ"
+  },
+  {
+    "name": "拉丁字母",
+    "symbol": "œ"
+  },
+  {
+    "name": "拼音",
+    "symbol": "ā"
+  },
+  {
+    "name": "拼音",
+    "symbol": "á"
+  },
+  {
+    "name": "拼音",
+    "symbol": "ǎ"
+  },
+  {
+    "name": "拼音",
+    "symbol": "à"
+  },
+  {
+    "name": "拼音",
+    "symbol": "ō"
+  },
+  {
+    "name": "拼音",
+    "symbol": "ó"
+  },
+  {
+    "name": "拼音",
+    "symbol": "ǒ"
+  },
+  {
+    "name": "拼音",
+    "symbol": "ò"
+  },
+  {
+    "name": "拼音",
+    "symbol": "ê"
+  },
+  {
+    "name": "拼音",
+    "symbol": "ń"
+  },
+  {
+    "name": "拼音",
+    "symbol": "ē"
+  },
+  {
+    "name": "拼音",
+    "symbol": "é"
+  },
+  {
+    "name": "拼音",
+    "symbol": "ě"
+  },
+  {
+    "name": "拼音",
+    "symbol": "è"
+  },
+  {
+    "name": "拼音",
+    "symbol": "ī"
+  },
+  {
+    "name": "拼音",
+    "symbol": "í"
+  },
+  {
+    "name": "拼音",
+    "symbol": "ǐ"
+  },
+  {
+    "name": "拼音",
+    "symbol": "ì"
+  },
+  {
+    "name": "拼音",
+    "symbol": ""
+  },
+  {
+    "name": "拼音",
+    "symbol": "ň"
+  },
+  {
+    "name": "拼音",
+    "symbol": "ū"
+  },
+  {
+    "name": "拼音",
+    "symbol": "ú"
+  },
+  {
+    "name": "拼音",
+    "symbol": "ǔ"
+  },
+  {
+    "name": "拼音",
+    "symbol": "ù"
+  },
+  {
+    "name": "拼音",
+    "symbol": "ǖ"
+  },
+  {
+    "name": "拼音",
+    "symbol": "ǘ"
+  },
+  {
+    "name": "拼音",
+    "symbol": "ǚ"
+  },
+  {
+    "name": "拼音",
+    "symbol": "ǜ"
+  },
+  {
+    "name": "拼音",
+    "symbol": "ü"
+  },
+  {
+    "name": "拼音",
+    "symbol": ""
+  },
+  {
+    "name": "注音符号a",
+    "symbol": "ㄚ"
+  },
+  {
+    "name": "注音符号o",
+    "symbol": "ㄛ"
+  },
+  {
+    "name": "注音符号e",
+    "symbol": "ㄜ"
+  },
+  {
+    "name": "注音符号i",
+    "symbol": "ㄧ"
+  },
+  {
+    "name": "注音符号u",
+    "symbol": "ㄨ"
+  },
+  {
+    "name": "注音符号ü",
+    "symbol": "ㄩ"
+  },
+  {
+    "name": "注音符号ê",
+    "symbol": "ㄝ"
+  },
+  {
+    "name": "注音符号ai",
+    "symbol": "ㄞ"
+  },
+  {
+    "name": "注音符号ei",
+    "symbol": "ㄟ"
+  },
+  {
+    "name": "注音符号ao",
+    "symbol": "ㄠ"
+  },
+  {
+    "name": "注音符号ou",
+    "symbol": "ㄡ"
+  },
+  {
+    "name": "注音符号an",
+    "symbol": "ㄢ"
+  },
+  {
+    "name": "注音符号en",
+    "symbol": "ㄣ"
+  },
+  {
+    "name": "注音符号ang",
+    "symbol": "ㄤ"
+  },
+  {
+    "name": "注音符号eng",
+    "symbol": "ㄥ"
+  },
+  {
+    "name": "注音符号er",
+    "symbol": "ㄦ"
+  },
+  {
+    "name": "注音声母b",
+    "symbol": "ㄅ"
+  },
+  {
+    "name": "注音声母p",
+    "symbol": "ㄆ"
+  },
+  {
+    "name": "注音声母m",
+    "symbol": "ㄇ"
+  },
+  {
+    "name": "注音声母f",
+    "symbol": "ㄈ"
+  },
+  {
+    "name": "注音声母d",
+    "symbol": "ㄉ"
+  },
+  {
+    "name": "注音声母t",
+    "symbol": "ㄊ"
+  },
+  {
+    "name": "注音声母n",
+    "symbol": "ㄋ"
+  },
+  {
+    "name": "注音声母l",
+    "symbol": "ㄌ"
+  },
+  {
+    "name": "注音声母g",
+    "symbol": "ㄍ"
+  },
+  {
+    "name": "注音声母k",
+    "symbol": "ㄎ"
+  },
+  {
+    "name": "注音声母h",
+    "symbol": "ㄏ"
+  },
+  {
+    "name": "注音声母j",
+    "symbol": "ㄐ"
+  },
+  {
+    "name": "注音声母q",
+    "symbol": "ㄑ"
+  },
+  {
+    "name": "注音声母x",
+    "symbol": "ㄒ"
+  },
+  {
+    "name": "注音声母zh",
+    "symbol": "ㄓ"
+  },
+  {
+    "name": "注音声母ch",
+    "symbol": "ㄔ"
+  },
+  {
+    "name": "注音声母sh",
+    "symbol": "ㄕ"
+  },
+  {
+    "name": "注音声母r",
+    "symbol": "ㄖ"
+  },
+  {
+    "name": "注音声母z",
+    "symbol": "ㄗ"
+  },
+  {
+    "name": "注音声母c",
+    "symbol": "ㄘ"
+  },
+  {
+    "name": "注音声母s",
+    "symbol": "ㄙ"
+  },
+  {
+    "name": "大写零",
+    "symbol": "零"
+  },
+  {
+    "name": "大写壹",
+    "symbol": "壹"
+  },
+  {
+    "name": "大写贰",
+    "symbol": "贰"
+  },
+  {
+    "name": "大写叁",
+    "symbol": "叁"
+  },
+  {
+    "name": "大写肆",
+    "symbol": "肆"
+  },
+  {
+    "name": "大写伍",
+    "symbol": "伍"
+  },
+  {
+    "name": "大写陆",
+    "symbol": "陆"
+  },
+  {
+    "name": "大写柒",
+    "symbol": "柒"
+  },
+  {
+    "name": "大写捌",
+    "symbol": "捌"
+  },
+  {
+    "name": "大写玖",
+    "symbol": "玖"
+  },
+  {
+    "name": "大写拾",
+    "symbol": "拾"
+  },
+  {
+    "name": "大写佰",
+    "symbol": "佰"
+  },
+  {
+    "name": "大写仟",
+    "symbol": "仟"
+  },
+  {
+    "name": "大写万",
+    "symbol": "万"
+  },
+  {
+    "name": "大写亿",
+    "symbol": "亿"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "兆"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "吉"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "太"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "拍"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "艾"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "分"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "厘"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "毫"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "微"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "玊"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "嘂"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "槑"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "朤"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "囍"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "嬲"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "嫐"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "靐"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "龘"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "鑫"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "淼"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "焱"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "嘦"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "巭"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "勥"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "氼"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "嫑"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "炛"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "恏"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "兲"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "奣"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "烎"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "忈"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "龑"
+  },
+  {
+    "name": "横",
+    "symbol": "一"
+  },
+  {
+    "name": "竖",
+    "symbol": "丨"
+  },
+  {
+    "name": "撇",
+    "symbol": "丿"
+  },
+  {
+    "name": "点",
+    "symbol": "丶"
+  },
+  {
+    "name": "捺",
+    "symbol": "㇏"
+  },
+  {
+    "name": "竖钩",
+    "symbol": "亅"
+  },
+  {
+    "name": "弯钩",
+    "symbol": "乚"
+  },
+  {
+    "name": "横钩",
+    "symbol": "乛"
+  },
+  {
+    "name": "提",
+    "symbol": "㇀"
+  },
+  {
+    "name": "捺提",
+    "symbol": "乀"
+  },
+  {
+    "name": "构件",
+    "symbol": "ㄋ"
+  },
+  {
+    "name": "构件",
+    "symbol": "〇"
+  },
+  {
+    "name": "构件",
+    "symbol": "𠃊"
+  },
+  {
+    "name": "构件",
+    "symbol": "𠃎"
+  },
+  {
+    "name": "构件",
+    "symbol": "𠃍"
+  },
+  {
+    "name": "构件",
+    "symbol": "匚"
+  },
+  {
+    "name": "构件",
+    "symbol": "凵"
+  },
+  {
+    "name": "构件",
+    "symbol": "冂"
+  },
+  {
+    "name": "构件",
+    "symbol": "丅"
+  },
+  {
+    "name": "构件",
+    "symbol": "丄"
+  },
+  {
+    "name": "构件",
+    "symbol": "𠄌"
+  },
+  {
+    "name": "构件",
+    "symbol": "𠃋"
+  },
+  {
+    "name": "构件",
+    "symbol": "𡿨"
+  },
+  {
+    "name": "构件",
+    "symbol": "𠃌"
+  },
+  {
+    "name": "佛教",
+    "symbol": "卍"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "曱"
+  },
+  {
+    "name": "苏州码子一",
+    "symbol": "〡"
+  },
+  {
+    "name": "苏州码子二",
+    "symbol": "〢"
+  },
+  {
+    "name": "苏州码子三",
+    "symbol": "〣"
+  },
+  {
+    "name": "苏州码子四",
+    "symbol": "〤"
+  },
+  {
+    "name": "苏州码子五",
+    "symbol": "〥"
+  },
+  {
+    "name": "苏州码子六",
+    "symbol": "〦"
+  },
+  {
+    "name": "苏州码子七",
+    "symbol": "〧"
+  },
+  {
+    "name": "苏州码子八",
+    "symbol": "〨"
+  },
+  {
+    "name": "苏州码子九",
+    "symbol": "〩"
+  },
+  {
+    "name": "苏州码子十",
+    "symbol": "十"
+  },
+  {
+    "name": "法西斯",
+    "symbol": "卐"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "甴"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "弍"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "弎"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "弐"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "卄"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "巜"
+  },
+  {
+    "name": "闭标志",
+    "symbol": "〆"
+  },
+  {
+    "name": "特殊符号",
+    "symbol": "〃"
+  },
+  {
+    "name": "重复标识",
+    "symbol": "々"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "の"
+  },
+  {
+    "name": "中文字符",
+    "symbol": "囧"
+  },
+  {
+    "name": "点",
+    "symbol": "丶"
+  },
+  {
+    "name": "两点水",
+    "symbol": "冫"
+  },
+  {
+    "name": "三点水",
+    "symbol": "氵"
+  },
+  {
+    "name": "四点底",
+    "symbol": "灬"
+  },
+  {
+    "name": "双耳旁",
+    "symbol": "阝"
+  },
+  {
+    "name": "单耳旁",
+    "symbol": "卩"
+  },
+  {
+    "name": "立刀旁",
+    "symbol": "刂"
+  },
+  {
+    "name": "竖心旁",
+    "symbol": "忄"
+  },
+  {
+    "name": "言字旁",
+    "symbol": "讠"
+  },
+  {
+    "name": "提手旁",
+    "symbol": "扌"
+  },
+  {
+    "name": "单人旁",
+    "symbol": "亻"
+  },
+  {
+    "name": "双人旁",
+    "symbol": "彳"
+  },
+  {
+    "name": "危字头",
+    "symbol": "厃"
+  },
+  {
+    "name": "厂字头",
+    "symbol": "⺁"
+  },
+  {
+    "name": "风字头",
+    "symbol": "𠘨"
+  },
+  {
+    "name": "同字框",
+    "symbol": "⺆"
+  },
+  {
+    "name": "部首",
+    "symbol": "⺄"
+  },
+  {
+    "name": "广字头",
+    "symbol": "广"
+  },
+  {
+    "name": "病字旁",
+    "symbol": "疒"
+  },
+  {
+    "name": "食字旁",
+    "symbol": "饣"
+  },
+  {
+    "name": "金字旁",
+    "symbol": "钅"
+  },
+  {
+    "name": "示字旁",
+    "symbol": "礻"
+  },
+  {
+    "name": "衣字旁",
+    "symbol": "衤"
+  },
+  {
+    "name": "走之旁",
+    "symbol": "辶"
+  },
+  {
+    "name": "牛字旁",
+    "symbol": "牜"
+  },
+  {
+    "name": "金字旁",
+    "symbol": "釒"
+  },
+  {
+    "name": "食字旁",
+    "symbol": "飠"
+  },
+  {
+    "name": "疏字旁",
+    "symbol": "⺪"
+  },
+  {
+    "name": "足字旁",
+    "symbol": "⻊"
+  },
+  {
+    "name": "绞丝旁",
+    "symbol": "糹"
+  },
+  {
+    "name": "月字旁",
+    "symbol": "⺝"
+  },
+  {
+    "name": "部首",
+    "symbol": "丩"
+  },
+  {
+    "name": "将字旁",
+    "symbol": "丬"
+  },
+  {
+    "name": "反犬旁",
+    "symbol": "犭"
+  },
+  {
+    "name": "绞丝旁",
+    "symbol": "纟"
+  },
+  {
+    "name": "建字底",
+    "symbol": "廴"
+  },
+  {
+    "name": "反文旁",
+    "symbol": "攵"
+  },
+  {
+    "name": "冬字头",
+    "symbol": "夊"
+  },
+  {
+    "name": "皿字底",
+    "symbol": "皿"
+  },
+  {
+    "name": "臼字旁",
+    "symbol": "臼"
+  },
+  {
+    "name": "虎字头",
+    "symbol": "虍"
+  },
+  {
+    "name": "包字头",
+    "symbol": "勹"
+  },
+  {
+    "name": "尤字旁",
+    "symbol": "尢"
+  },
+  {
+    "name": "弄字底",
+    "symbol": "廾"
+  },
+  {
+    "name": "部首",
+    "symbol": "歺"
+  },
+  {
+    "name": "构件",
+    "symbol": "夬"
+  },
+  {
+    "name": "构件",
+    "symbol": "氺"
+  },
+  {
+    "name": "构件",
+    "symbol": "丂"
+  },
+  {
+    "name": "爪字头",
+    "symbol": "爫"
+  },
+  {
+    "name": "登字头",
+    "symbol": "癶"
+  },
+  {
+    "name": "者字头",
+    "symbol": "耂"
+  },
+  {
+    "name": "聿字头",
+    "symbol": "⺻"
+  },
+  {
+    "name": "竹字头",
+    "symbol": "⺮"
+  },
+  {
+    "name": "部首",
+    "symbol": "⺳"
+  },
+  {
+    "name": "部首",
+    "symbol": "⺶"
+  },
+  {
+    "name": "部首",
+    "symbol": "⺷"
+  },
+  {
+    "name": "负字头",
+    "symbol": "⺈"
+  },
+  {
+    "name": "部首",
+    "symbol": "龵"
+  },
+  {
+    "name": "部首",
+    "symbol": "彐"
+  },
+  {
+    "name": "部首",
+    "symbol": "⺋"
+  },
+  {
+    "name": "部首",
+    "symbol": "罒"
+  },
+  {
+    "name": "栗字头",
+    "symbol": "覀"
+  },
+  {
+    "name": "雨字头",
+    "symbol": "⻗"
+  },
+  {
+    "name": "部首",
+    "symbol": "亠"
+  },
+  {
+    "name": "宝盖头",
+    "symbol": "宀"
+  },
+  {
+    "name": "秃宝盖",
+    "symbol": "冖"
+  },
+  {
+    "name": "草字头",
+    "symbol": "艹"
+  },
+  {
+    "name": "部首",
+    "symbol": "⺌"
+  },
+  {
+    "name": "倒八",
+    "symbol": "丷"
+  },
+  {
+    "name": "告字头",
+    "symbol": "⺧"
+  },
+  {
+    "name": "构件",
+    "symbol": "亇"
+  },
+  {
+    "name": "三撇旁",
+    "symbol": "彡"
+  },
+  {
+    "name": "长元音",
+    "symbol": "ɑː"
+  },
+  {
+    "name": "长元音",
+    "symbol": "ɔ:"
+  },
+  {
+    "name": "长元音",
+    "symbol": "ɜː"
+  },
+  {
+    "name": "长元音",
+    "symbol": "i:"
+  },
+  {
+    "name": "长元音",
+    "symbol": "u:"
+  },
+  {
+    "name": "短元音",
+    "symbol": "ʌ"
+  },
+  {
+    "name": "短元音",
+    "symbol": "ɒ"
+  },
+  {
+    "name": "短元音",
+    "symbol": "ə"
+  },
+  {
+    "name": "短元音",
+    "symbol": "ɪ"
+  },
+  {
+    "name": "短元音",
+    "symbol": "ʊ"
+  },
+  {
+    "name": "短元音",
+    "symbol": "e"
+  },
+  {
+    "name": "短元音",
+    "symbol": "æ"
+  },
+  {
+    "name": "双元音",
+    "symbol": "eɪ"
+  },
+  {
+    "name": "双元音",
+    "symbol": "aɪ"
+  },
+  {
+    "name": "双元音",
+    "symbol": "ɔɪ"
+  },
+  {
+    "name": "双元音",
+    "symbol": "ɪə"
+  },
+  {
+    "name": "双元音",
+    "symbol": "eə"
+  },
+  {
+    "name": "双元音",
+    "symbol": "ʊə"
+  },
+  {
+    "name": "双元音",
+    "symbol": "əʊ"
+  },
+  {
+    "name": "双元音",
+    "symbol": "aʊ"
+  },
+  {
+    "name": "清辅音",
+    "symbol": "p"
+  },
+  {
+    "name": "清辅音",
+    "symbol": "t"
+  },
+  {
+    "name": "清辅音",
+    "symbol": "k"
+  },
+  {
+    "name": "清辅音",
+    "symbol": "f"
+  },
+  {
+    "name": "清辅音",
+    "symbol": "θ"
+  },
+  {
+    "name": "清辅音",
+    "symbol": "s"
+  },
+  {
+    "name": "浊辅音",
+    "symbol": "b"
+  },
+  {
+    "name": "浊辅音",
+    "symbol": "d"
+  },
+  {
+    "name": "浊辅音",
+    "symbol": "g"
+  },
+  {
+    "name": "浊辅音",
+    "symbol": "v"
+  },
+  {
+    "name": "浊辅音",
+    "symbol": "ð"
+  },
+  {
+    "name": "浊辅音",
+    "symbol": "z"
+  },
+  {
+    "name": "清辅音",
+    "symbol": "ʃ"
+  },
+  {
+    "name": "清辅音",
+    "symbol": "h"
+  },
+  {
+    "name": "清辅音",
+    "symbol": "ts"
+  },
+  {
+    "name": "清辅音",
+    "symbol": "tʃ"
+  },
+  {
+    "name": "半元音",
+    "symbol": "j"
+  },
+  {
+    "name": "清辅音",
+    "symbol": "tr"
+  },
+  {
+    "name": "浊辅音",
+    "symbol": "ʒ"
+  },
+  {
+    "name": "浊辅音",
+    "symbol": "r"
+  },
+  {
+    "name": "浊辅音",
+    "symbol": "dz"
+  },
+  {
+    "name": "浊辅音",
+    "symbol": "dʒ"
+  },
+  {
+    "name": "浊辅音",
+    "symbol": "dr"
+  },
+  {
+    "name": "半元音",
+    "symbol": "w"
+  },
+  {
+    "name": "鼻音",
+    "symbol": "m"
+  },
+  {
+    "name": "鼻音",
+    "symbol": "n"
+  },
+  {
+    "name": "鼻音",
+    "symbol": "ŋ"
+  },
+  {
+    "name": "近音",
+    "symbol": "l"
+  },
+  {
+    "name": "平假名a",
+    "symbol": "あ"
+  },
+  {
+    "name": "平假名i",
+    "symbol": "い"
+  },
+  {
+    "name": "平假名u",
+    "symbol": "う"
+  },
+  {
+    "name": "平假名e",
+    "symbol": "え"
+  },
+  {
+    "name": "平假名o",
+    "symbol": "お"
+  },
+  {
+    "name": "片假名a",
+    "symbol": "ア"
+  },
+  {
+    "name": "片假名i",
+    "symbol": "イ"
+  },
+  {
+    "name": "片假名u",
+    "symbol": "ウ"
+  },
+  {
+    "name": "片假名e",
+    "symbol": "エ"
+  },
+  {
+    "name": "片假名o",
+    "symbol": "オ"
+  },
+  {
+    "name": "平假名ka",
+    "symbol": "か"
+  },
+  {
+    "name": "平假名ki",
+    "symbol": "き"
+  },
+  {
+    "name": "平假名ku",
+    "symbol": "く"
+  },
+  {
+    "name": "平假名ke",
+    "symbol": "け"
+  },
+  {
+    "name": "平假名ko",
+    "symbol": "こ"
+  },
+  {
+    "name": "片假名ka",
+    "symbol": "カ"
+  },
+  {
+    "name": "片假名ki",
+    "symbol": "キ"
+  },
+  {
+    "name": "片假名ku",
+    "symbol": "ク"
+  },
+  {
+    "name": "片假名ke",
+    "symbol": "ケ"
+  },
+  {
+    "name": "片假名ko",
+    "symbol": "コ"
+  },
+  {
+    "name": "平假名sa",
+    "symbol": "さ"
+  },
+  {
+    "name": "平假名shi",
+    "symbol": "し"
+  },
+  {
+    "name": "平假名su",
+    "symbol": "す"
+  },
+  {
+    "name": "平假名se",
+    "symbol": "せ"
+  },
+  {
+    "name": "平假名so",
+    "symbol": "そ"
+  },
+  {
+    "name": "片假名sa",
+    "symbol": "サ"
+  },
+  {
+    "name": "片假名shi",
+    "symbol": "シ"
+  },
+  {
+    "name": "片假名su",
+    "symbol": "ス"
+  },
+  {
+    "name": "片假名se",
+    "symbol": "セ"
+  },
+  {
+    "name": "片假名so",
+    "symbol": "ソ"
+  },
+  {
+    "name": "平假名ta",
+    "symbol": "た"
+  },
+  {
+    "name": "平假名chi",
+    "symbol": "ち"
+  },
+  {
+    "name": "平假名tsu",
+    "symbol": "つ"
+  },
+  {
+    "name": "平假名te",
+    "symbol": "て"
+  },
+  {
+    "name": "平假名to",
+    "symbol": "と"
+  },
+  {
+    "name": "片假名ta",
+    "symbol": "タ"
+  },
+  {
+    "name": "片假名chi",
+    "symbol": "チ"
+  },
+  {
+    "name": "片假名tsu",
+    "symbol": "ツ"
+  },
+  {
+    "name": "片假名te",
+    "symbol": "テ"
+  },
+  {
+    "name": "片假名to",
+    "symbol": "ト"
+  },
+  {
+    "name": "平假名na",
+    "symbol": "な"
+  },
+  {
+    "name": "平假名ni",
+    "symbol": "に"
+  },
+  {
+    "name": "平假名nu",
+    "symbol": "ぬ"
+  },
+  {
+    "name": "平假名ne",
+    "symbol": "ね"
+  },
+  {
+    "name": "平假名no",
+    "symbol": "の"
+  },
+  {
+    "name": "片假名na",
+    "symbol": "ナ"
+  },
+  {
+    "name": "片假名ni",
+    "symbol": "ニ"
+  },
+  {
+    "name": "片假名nu",
+    "symbol": "ヌ"
+  },
+  {
+    "name": "片假名ne",
+    "symbol": "ネ"
+  },
+  {
+    "name": "片假名no",
+    "symbol": "ノ"
+  },
+  {
+    "name": "平假名ha",
+    "symbol": "は"
+  },
+  {
+    "name": "平假名hi",
+    "symbol": "ひ"
+  },
+  {
+    "name": "平假名fu",
+    "symbol": "ふ"
+  },
+  {
+    "name": "平假名he",
+    "symbol": "へ"
+  },
+  {
+    "name": "平假名ho",
+    "symbol": "ほ"
+  },
+  {
+    "name": "片假名ha",
+    "symbol": "ハ"
+  },
+  {
+    "name": "片假名hi",
+    "symbol": "ヒ"
+  },
+  {
+    "name": "片假名fu",
+    "symbol": "フ"
+  },
+  {
+    "name": "片假名he",
+    "symbol": "ヘ"
+  },
+  {
+    "name": "片假名ho",
+    "symbol": "ホ"
+  },
+  {
+    "name": "平假名ma",
+    "symbol": "ま"
+  },
+  {
+    "name": "平假名mi",
+    "symbol": "み"
+  },
+  {
+    "name": "平假名mu",
+    "symbol": "む"
+  },
+  {
+    "name": "平假名me",
+    "symbol": "め"
+  },
+  {
+    "name": "平假名mo",
+    "symbol": "も"
+  },
+  {
+    "name": "片假名ma",
+    "symbol": "マ"
+  },
+  {
+    "name": "片假名mi",
+    "symbol": "ミ"
+  },
+  {
+    "name": "片假名mu",
+    "symbol": "ム"
+  },
+  {
+    "name": "片假名me",
+    "symbol": "メ"
+  },
+  {
+    "name": "片假名mo",
+    "symbol": "モ"
+  },
+  {
+    "name": "平假名ya",
+    "symbol": "や"
+  },
+  {
+    "name": "平假名yu",
+    "symbol": "ゆ"
+  },
+  {
+    "name": "平假名yo",
+    "symbol": "よ"
+  },
+  {
+    "name": "片假名ya",
+    "symbol": "ヤ"
+  },
+  {
+    "name": "片假名yu",
+    "symbol": "ユ"
+  },
+  {
+    "name": "片假名yo",
+    "symbol": "ヨ"
+  },
+  {
+    "name": "平假名ra",
+    "symbol": "ら"
+  },
+  {
+    "name": "平假名ri",
+    "symbol": "り"
+  },
+  {
+    "name": "平假名ru",
+    "symbol": "る"
+  },
+  {
+    "name": "平假名re",
+    "symbol": "れ"
+  },
+  {
+    "name": "平假名ro",
+    "symbol": "ろ"
+  },
+  {
+    "name": "片假名ra",
+    "symbol": "ラ"
+  },
+  {
+    "name": "片假名ri",
+    "symbol": "リ"
+  },
+  {
+    "name": "片假名ru",
+    "symbol": "ル"
+  },
+  {
+    "name": "片假名re",
+    "symbol": "レ"
+  },
+  {
+    "name": "片假名ro",
+    "symbol": "ロ"
+  },
+  {
+    "name": "平假名wa",
+    "symbol": "わ"
+  },
+  {
+    "name": "平假名wo",
+    "symbol": "を"
+  },
+  {
+    "name": "平假名n",
+    "symbol": "ん"
+  },
+  {
+    "name": "片假名wa",
+    "symbol": "ワ"
+  },
+  {
+    "name": "片假名wo",
+    "symbol": "ヲ"
+  },
+  {
+    "name": "片假名n",
+    "symbol": "ン"
+  },
+  {
+    "name": "平假名ga",
+    "symbol": "が"
+  },
+  {
+    "name": "平假名gi",
+    "symbol": "ぎ"
+  },
+  {
+    "name": "平假名gu",
+    "symbol": "ぐ"
+  },
+  {
+    "name": "平假名ge",
+    "symbol": "げ"
+  },
+  {
+    "name": "平假名go",
+    "symbol": "ご"
+  },
+  {
+    "name": "片假名ga",
+    "symbol": "ガ"
+  },
+  {
+    "name": "片假名gi",
+    "symbol": "ギ"
+  },
+  {
+    "name": "片假名gu",
+    "symbol": "グ"
+  },
+  {
+    "name": "片假名ge",
+    "symbol": "ゲ"
+  },
+  {
+    "name": "片假名go",
+    "symbol": "ゴ"
+  },
+  {
+    "name": "平假名za",
+    "symbol": "ざ"
+  },
+  {
+    "name": "平假名ji",
+    "symbol": "じ"
+  },
+  {
+    "name": "平假名zu",
+    "symbol": "ず"
+  },
+  {
+    "name": "平假名ze",
+    "symbol": "ぜ"
+  },
+  {
+    "name": "平假名zo",
+    "symbol": "ぞ"
+  },
+  {
+    "name": "片假名za",
+    "symbol": "ザ"
+  },
+  {
+    "name": "片假名ji",
+    "symbol": "ジ"
+  },
+  {
+    "name": "片假名zu",
+    "symbol": "ズ"
+  },
+  {
+    "name": "片假名ze",
+    "symbol": "ゼ"
+  },
+  {
+    "name": "片假名zo",
+    "symbol": "ゾ"
+  },
+  {
+    "name": "平假名da",
+    "symbol": "だ"
+  },
+  {
+    "name": "平假名dji",
+    "symbol": "ぢ"
+  },
+  {
+    "name": "平假名dzu",
+    "symbol": "づ"
+  },
+  {
+    "name": "平假名de",
+    "symbol": "で"
+  },
+  {
+    "name": "平假名do",
+    "symbol": "ど"
+  },
+  {
+    "name": "片假名da",
+    "symbol": "ダ"
+  },
+  {
+    "name": "片假名dji",
+    "symbol": "ヂ"
+  },
+  {
+    "name": "片假名dzu",
+    "symbol": "ヅ"
+  },
+  {
+    "name": "片假名de",
+    "symbol": "デ"
+  },
+  {
+    "name": "片假名do",
+    "symbol": "ド"
+  },
+  {
+    "name": "平假名ba",
+    "symbol": "ば"
+  },
+  {
+    "name": "平假名bi",
+    "symbol": "び"
+  },
+  {
+    "name": "平假名bu",
+    "symbol": "ぶ"
+  },
+  {
+    "name": "平假名be",
+    "symbol": "べ"
+  },
+  {
+    "name": "平假名bo",
+    "symbol": "ぼ"
+  },
+  {
+    "name": "片假名ba",
+    "symbol": "バ"
+  },
+  {
+    "name": "片假名bi",
+    "symbol": "ビ"
+  },
+  {
+    "name": "片假名bu",
+    "symbol": "ブ"
+  },
+  {
+    "name": "片假名be",
+    "symbol": "ベ"
+  },
+  {
+    "name": "片假名bo",
+    "symbol": "ボ"
+  },
+  {
+    "name": "平假名pa",
+    "symbol": "ぱ"
+  },
+  {
+    "name": "平假名pi",
+    "symbol": "ぴ"
+  },
+  {
+    "name": "平假名pu",
+    "symbol": "ぷ"
+  },
+  {
+    "name": "平假名pe",
+    "symbol": "ぺ"
+  },
+  {
+    "name": "平假名po",
+    "symbol": "ぽ"
+  },
+  {
+    "name": "片假名pa",
+    "symbol": "パ"
+  },
+  {
+    "name": "片假名pi",
+    "symbol": "ピ"
+  },
+  {
+    "name": "片假名pu",
+    "symbol": "プ"
+  },
+  {
+    "name": "片假名pe",
+    "symbol": "ペ"
+  },
+  {
+    "name": "片假名po",
+    "symbol": "ポ"
+  },
+  {
+    "name": "小写平假名a",
+    "symbol": "ぁ"
+  },
+  {
+    "name": "小写平假名i",
+    "symbol": "ぃ"
+  },
+  {
+    "name": "小写平假名u",
+    "symbol": "ぅ"
+  },
+  {
+    "name": "小写平假名e",
+    "symbol": "ぇ"
+  },
+  {
+    "name": "小写平假名o",
+    "symbol": "ぉ"
+  },
+  {
+    "name": "小写片假名a",
+    "symbol": "ァ"
+  },
+  {
+    "name": "小写片假名i",
+    "symbol": "ィ"
+  },
+  {
+    "name": "小写片假名u",
+    "symbol": "ゥ"
+  },
+  {
+    "name": "小写片假名e",
+    "symbol": "ェ"
+  },
+  {
+    "name": "小写片假名o",
+    "symbol": "ォ"
+  },
+  {
+    "name": "小写平假名ya",
+    "symbol": "ゃ"
+  },
+  {
+    "name": "小写平假名yu",
+    "symbol": "ゅ"
+  },
+  {
+    "name": "小写平假名yo",
+    "symbol": "ょ"
+  },
+  {
+    "name": "促音平假名",
+    "symbol": "っ"
+  },
+  {
+    "name": "古平假名wa",
+    "symbol": "ゎ"
+  },
+  {
+    "name": "小写片假名ya",
+    "symbol": "ャ"
+  },
+  {
+    "name": "小写片假名yu",
+    "symbol": "ュ"
+  },
+  {
+    "name": "小写片假名yo",
+    "symbol": "ョ"
+  },
+  {
+    "name": "促音片假名",
+    "symbol": "ッ"
+  },
+  {
+    "name": "古片假名wa",
+    "symbol": "ヮ"
+  },
+  {
+    "name": "古平假名wi",
+    "symbol": "ゐ"
+  },
+  {
+    "name": "古平假名we",
+    "symbol": "ゑ"
+  },
+  {
+    "name": "古片假名wi",
+    "symbol": "ヰ"
+  },
+  {
+    "name": "古片假名we",
+    "symbol": "ヱ"
+  },
+  {
+    "name": "特殊片假名ke",
+    "symbol": "ヵ"
+  },
+  {
+    "name": "特殊片假名ke",
+    "symbol": "ヵ"
+  },
+  {
+    "name": "特殊片假名ka",
+    "symbol": "ヶ"
+  },
+  {
+    "name": "日文字符",
+    "symbol": "゛"
+  },
+  {
+    "name": "日文字符",
+    "symbol": "゜"
+  },
+  {
+    "name": "日文字符",
+    "symbol": "「"
+  },
+  {
+    "name": "日文字符",
+    "symbol": "」"
+  },
+  {
+    "name": "日文字符",
+    "symbol": "・"
+  },
+  {
+    "name": "日文字符",
+    "symbol": "、"
+  },
+  {
+    "name": "日文字符",
+    "symbol": "。"
+  },
+  {
+    "name": "日文字符",
+    "symbol": "ー"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅏ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅑ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅓ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅕ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅗ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅛ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅜ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅠ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅡ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅣ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅐ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅒ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅔ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅖ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅘ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅙ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅚ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅝ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅞ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅟ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅢ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㄱ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㄴ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㄷ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㄹ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅁ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅂ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅅ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅇ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅈ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅊ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅋ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅌ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅍ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅎ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㄲ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㄸ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅃ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅆ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "ㅉ"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㉠"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㉡"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㉢"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㉣"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㉤"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㉥"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㉦"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㉧"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㉨"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㉩"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㉪"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㉫"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㉸"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㉹"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㉺"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㉻"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈀"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈁"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈂"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈃"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈄"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈅"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈆"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈇"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈈"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈉"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈊"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈋"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈌"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈍"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈎"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈏"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈐"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈑"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈒"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈓"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈔"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈕"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈖"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈗"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈘"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈙"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈚"
+  },
+  {
+    "name": "韩文字符",
+    "symbol": "㈛"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "А"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "Б"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "В"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "Г"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "Д"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "Е"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "Ё"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "Ж"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "З"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "И"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "Й"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "К"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "Л"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "М"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "Н"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "О"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "П"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "Р"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "С"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "Т"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "У"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "Ф"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "Х"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "Ц"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "Ч"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "Ш"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "Щ"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "Ъ"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "Ы"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "Ь"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "Э"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "Ю"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "Я"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "а"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "б"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "в"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "г"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "д"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "е"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "ё"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "ж"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "з"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "и"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "й"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "к"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "л"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "м"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "н"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "о"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "п"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "р"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "с"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "т"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "у"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "ф"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "х"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "ц"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "ч"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "ш"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "щ"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "ъ"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "ы"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "ь"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "э"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "ю"
+  },
+  {
+    "name": "俄文字母",
+    "symbol": "я"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┌"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┬"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┐"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┏"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┳"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┓"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╔"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╦"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╗"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╭"
+  },
+  {
+    "name": "制表符",
+    "symbol": "─"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╮"
+  },
+  {
+    "name": "制表符",
+    "symbol": "├"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┼"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┤"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┣"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╋"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┫"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╠"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╬"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╣"
+  },
+  {
+    "name": "制表符",
+    "symbol": "│"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╳"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┃"
+  },
+  {
+    "name": "制表符",
+    "symbol": "└"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┴"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┘"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┗"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┻"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┛"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╚"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╩"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╝"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╰"
+  },
+  {
+    "name": "制表符",
+    "symbol": "━"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╯"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┍"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┑"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┎"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┒"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╒"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╕"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╓"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╖"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╱"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╲"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┄"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┅"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┕"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┙"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┖"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┚"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╘"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╛"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╙"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╜"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╲"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╱"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┆"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┇"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┝"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┞"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┟"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┠"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┡"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┢"
+  },
+  {
+    "name": "制表符",
+    "symbol": "═"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╞"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╟"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╡"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╢"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╪"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┭"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┮"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┯"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┰"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┱"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┲"
+  },
+  {
+    "name": "制表符",
+    "symbol": "║"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╤"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╥"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╧"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╨"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╫"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┥"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┦"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┧"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┨"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┩"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┪"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┽"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┾"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┿"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╀"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╁"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╂"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┵"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┶"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┷"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┸"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┹"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┺"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╄"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╅"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╆"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╇"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╈"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╉"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┈"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┉"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┊"
+  },
+  {
+    "name": "制表符",
+    "symbol": "┋"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╃"
+  },
+  {
+    "name": "制表符",
+    "symbol": "╊"
+  }
+]

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="72,122">
+    <Font name="item" facename="main_font" size="7"/>
+    <List bkcolor="#ff2d2d2d" bordercolor="#ff555555" bordersize="1" vscrollbarstyle="scroll"
+    resetscrollpos="false" inset="6,6,6,6" header="hidden" itemlinecolor="#ff555555" adapttochildsize="true"
+    itemfont="item" itemalign="center" itemsize="0,20"
+    itemtextcolor="#ffbbbbbb" itemselectedtextcolor="#ffffffff"
+    itemhotimage="file='img/status/Key_languages_menu_list_normal.png' corner='10,10,10,10'" 
+    itemselectedimage="file='img/status/Key_languages_menu_list_click.png' corner='10,10,10,10'"/> 
+</Window>

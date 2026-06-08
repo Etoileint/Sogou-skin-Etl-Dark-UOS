@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <VerticalLayout>
+        <Include source="container_toolbars.xml"/>
+
+        <VerticalLayout childpadding="3">
+            <HorizontalLayout childpadding="2">
+                <ButtonKey name="`" textid="page_multiLanguage_ButtonKey__" toptext="~" enginecode="#C0" style="key_multi_func" textpadding="0,30,0,0"/>
+                <ButtonKey name="1" textid="page_multiLanguage_ButtonKey_1" toptext="!" enginecode="#31" style="key_multi"/>
+                <ButtonKey name="2" textid="page_multiLanguage_ButtonKey_2" toptext="@" enginecode="#32" style="key_multi"/>
+                <ButtonKey name="3" textid="page_multiLanguage_ButtonKey_3" toptext="#" enginecode="#33" style="key_multi"/>
+                <ButtonKey name="4" textid="page_multiLanguage_ButtonKey_4" toptext="$" enginecode="#34" style="key_multi"/>
+                <ButtonKey name="5" textid="page_multiLanguage_ButtonKey_5" toptext="%" enginecode="#35" style="key_multi"/>
+                <ButtonKey name="6" textid="page_multiLanguage_ButtonKey_6" toptext="^" enginecode="#36" style="key_multi"/>
+                <ButtonKey name="7" textid="page_multiLanguage_ButtonKey_7" toptext="&" enginecode="#37" style="key_multi"/>
+                <ButtonKey name="8" textid="page_multiLanguage_ButtonKey_8" toptext="*" enginecode="#38" style="key_multi"/>
+                <ButtonKey name="9" textid="page_multiLanguage_ButtonKey_9" toptext="(" enginecode="#39" style="key_multi"/>
+                <ButtonKey name="0" textid="page_multiLanguage_ButtonKey_0" toptext=")" enginecode="#30" style="key_multi"/>
+                <ButtonKey name="-" textid="page_multiLanguage_ButtonKey___1" toptext="-" enginecode="#BD" style="key_multi"/>
+                <ButtonKey name="=" textid="page_multiLanguage_ButtonKey___2" toptext="+" enginecode="#BB" style="key_multi"/>
+                <ButtonKey style="key_delete" enginecode="#08" width="240"/>
+            </HorizontalLayout>
+
+            <HorizontalLayout childpadding="2">
+                <ButtonKey textid="page_multiLanguage_ButtonKey_14" enginecode="#09" style="key_multi_func" width="180"/>
+                <ButtonKey name="Q" textid="page_multiLanguage_ButtonKey_Q" enginecode="#51" style="key_multi"/>
+                <ButtonKey name="W" textid="page_multiLanguage_ButtonKey_W" enginecode="#57" style="key_multi"/>
+                <ButtonKey name="E" textid="page_multiLanguage_ButtonKey_E" enginecode="#45" style="key_multi"/>
+                <ButtonKey name="R" textid="page_multiLanguage_ButtonKey_R" enginecode="#52" style="key_multi"/>
+                <ButtonKey name="T" textid="page_multiLanguage_ButtonKey_T" enginecode="#54" style="key_multi"/>
+                <ButtonKey name="Y" textid="page_multiLanguage_ButtonKey_Y" enginecode="#59" style="key_multi"/>
+                <ButtonKey name="U" textid="page_multiLanguage_ButtonKey_U" enginecode="#55" style="key_multi"/>
+                <ButtonKey name="I" textid="page_multiLanguage_ButtonKey_I" enginecode="#49" style="key_multi"/>
+                <ButtonKey name="O" textid="page_multiLanguage_ButtonKey_O" enginecode="#4f" style="key_multi"/>
+                <ButtonKey name="P" textid="page_multiLanguage_ButtonKey_P" enginecode="#50" style="key_multi"/>
+                <ButtonKey name="braces_l" textid="page_multiLanguage_ButtonKey_braces_l" toptext="{" enginecode="#DB" style="key_multi"/>
+                <ButtonKey name="braces_r" textid="page_multiLanguage_ButtonKey_braces_r" toptext="}" enginecode="#DD" style="key_multi"/>
+                <ButtonKey name="\" textid="page_multiLanguage_ButtonKey___3" toptext="|" enginecode="#DC" style="key_multi" width="180"/>
+            </HorizontalLayout>
+
+            <HorizontalLayout childpadding="2">
+                <OptionBase name="opt_multi_caps" textid="page_multiLanguage_OptionBase_opt_multi_caps" style="key_opt_multi_func" width="228"/>
+                <ButtonKey name="A" textid="page_multiLanguage_ButtonKey_A" enginecode="#41" style="key_multi"/>
+                <ButtonKey name="S" textid="page_multiLanguage_ButtonKey_S" enginecode="#53" style="key_multi"/>
+                <ButtonKey name="D" textid="page_multiLanguage_ButtonKey_D" enginecode="#44" style="key_multi"/>
+                <ButtonKey name="F" textid="page_multiLanguage_ButtonKey_F" enginecode="#46" style="key_multi"/>
+                <ButtonKey name="G" textid="page_multiLanguage_ButtonKey_G" enginecode="#47" style="key_multi"/>
+                <ButtonKey name="H" textid="page_multiLanguage_ButtonKey_H" enginecode="#48" style="key_multi"/>
+                <ButtonKey name="J" textid="page_multiLanguage_ButtonKey_J" enginecode="#4a" style="key_multi"/>
+                <ButtonKey name="K" textid="page_multiLanguage_ButtonKey_K" enginecode="#4b" style="key_multi"/>
+                <ButtonKey name="L" textid="page_multiLanguage_ButtonKey_L" enginecode="#4c" style="key_multi"/>
+                <ButtonKey name=";" textid="page_multiLanguage_ButtonKey___4" toptext=":" enginecode="#BA" style="key_multi"/>
+                <ButtonKey name="'" textid="page_multiLanguage_ButtonKey___5" toptext="&quot" enginecode="#DE" style="key_multi"/>
+                <ButtonKey textid="page_multiLanguage_ButtonKey_39" enginecode="#0D" style="key_multi_func" width="240"/>
+            </HorizontalLayout>
+
+            <HorizontalLayout childpadding="2">
+                <OptionBase name="opt_multi_shift" textid="page_multiLanguage_OptionBase_opt_multi_shift" style="key_opt_multi_func" width="276"/>
+                <ButtonKey name="Z" textid="page_multiLanguage_ButtonKey_Z" enginecode="#5a" style="key_multi"/>
+                <ButtonKey name="X" textid="page_multiLanguage_ButtonKey_X" enginecode="#58" style="key_multi"/>
+                <ButtonKey name="C" textid="page_multiLanguage_ButtonKey_C" enginecode="#43" style="key_multi"/>
+                <ButtonKey name="V" textid="page_multiLanguage_ButtonKey_V" enginecode="#56" style="key_multi"/>
+                <ButtonKey name="B" textid="page_multiLanguage_ButtonKey_B" enginecode="#42" style="key_multi"/>
+                <ButtonKey name="N" textid="page_multiLanguage_ButtonKey_N" enginecode="#4e" style="key_multi"/>
+                <ButtonKey name="M" textid="page_multiLanguage_ButtonKey_M" enginecode="#4d" style="key_multi"/>
+                <ButtonKey name="," textid="page_multiLanguage_ButtonKey___6" toptext="<" enginecode="#BC" style="key_multi"/>
+                <ButtonKey name="." textid="page_multiLanguage_ButtonKey___7" toptext=">" enginecode="#BE" style="key_multi"/>
+                <ButtonKey name="/" textid="page_multiLanguage_ButtonKey___8" toptext="?" enginecode="#BF" style="key_multi"/>
+                <OptionBase name="opt_multi_shift" textid="page_multiLanguage_OptionBase_opt_multi_shift" style="key_opt_multi_func" width="296"/>
+            </HorizontalLayout>
+
+            <HorizontalLayout childpadding="2">
+                <!-- <OptionBase name="opt_multi_ctrl" textid="page_multiLanguage_OptionBase_opt_multi_ctrl" style="key_opt_multi_func"/> -->
+                <OptionBase name="opt_multi_menu" textid="page_multiLanguage_OptionBase_opt_multi_menu" style="key_opt_multi_func" width="324"/>
+                <ButtonKey style="key_space" enginecode="#20" width="585"/>
+                <ButtonBase name="btn_menu" style="key_multi_func" width="394">
+                    <HorizontalLayout adapttochildsize="true" anchoralign="center,vcenter" mouse="false" mousechild="false">
+                        <Label name="menu_text" textid="page_multiLanguage_Label_menu_text" font="26" textcolor="#ff36373b" autocalcwidth="true" autocalcheight="true"/>
+                        <Label textid="page_multiLanguage_Label_2" font="26" textcolor="#ff36373b" autocalcwidth="true" autocalcheight="true"/>
+                        <Control bkimage="file='img/virtualkeyboard/pad_menu_earth.png'" width="29" height="28"/>
+                    </HorizontalLayout>
+                </ButtonBase>
+                <OptionBase name="opt_multi_menu" textid="page_multiLanguage_OptionBase_opt_multi_menu" style="key_opt_multi_func" width="354"/>
+                <!-- <OptionBase name="opt_multi_ctrl" textid="page_multiLanguage_OptionBase_opt_multi_ctrl" style="key_opt_multi_func"/> -->
+            </HorizontalLayout>
+
+            <List name="list_menu" style="list_menu" float="true"/>
+        </VerticalLayout>
+    </VerticalLayout>
+</Window>

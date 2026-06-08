@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <VerticalLayout>
+        <Include source="container_toolbars.xml"/>
+        
+        <VerticalLayout childpadding="3" inset="6,12,6,6">
+            <TileLayout height="420" columns="5" rows="4" childpadding="6" childvpadding="3">
+                <!-- bordersize="1" bordercolor="#ffff0000" -->
+                <ButtonKey textid="page_16key_ButtonKey_1" enginecode="#60" style="key_button" style="key_button_16key"/>
+                <ButtonKey textid="page_16key_ButtonKey_2" enginecode="#61" style="key_button" style="key_button_16key"/>
+                <ButtonKey textid="page_16key_ButtonKey_3" enginecode="#62" style="key_button" style="key_button_16key"/>
+                <ButtonKey textid="page_16key_ButtonKey_4" enginecode="#63" style="key_button" style="key_button_16key"/>
+                <ButtonKey style="key_delete" enginecode="#08" style="func_button_16key"/>
+                <ButtonKey textid="page_16key_ButtonKey_5" enginecode="#64" style="key_button" style="key_button_16key"/>
+                <ButtonKey textid="page_16key_ButtonKey_6" enginecode="#65" style="key_button" style="key_button_16key"/>
+                <ButtonKey textid="page_16key_ButtonKey_7" enginecode="#66" style="key_button" style="key_button_16key"/>
+                <ButtonKey textid="page_16key_ButtonKey_8" enginecode="#67" style="key_button" style="key_button_16key"/>
+                <ResetKey textid="page_16key_ResetKey_1" style="func_button" style="func_button_16key"/>
+                <ButtonKey textid="page_16key_ButtonKey_9" enginecode="#68" style="key_button" style="key_button_16key"/>
+                <ButtonKey textid="page_16key_ButtonKey_10" enginecode="#69" style="key_button" style="key_button_16key"/>
+                <ButtonKey textid="page_16key_ButtonKey_11" enginecode="#41" style="key_button" style="key_button_16key"/>
+                <ButtonKey textid="page_16key_ButtonKey_12" enginecode="#42" style="key_button" style="key_button_16key"/>
+                <ButtonKey style="key_enter" enginecode="#0D" style="func_button_16key"/>                
+                <ButtonKey textid="page_16key_ButtonKey_13" enginecode="#43" style="key_button" style="key_button_16key"/>
+                <ButtonKey textid="page_16key_ButtonKey_14" enginecode="#44" style="key_button" style="key_button_16key"/>
+                <ButtonKey textid="page_16key_ButtonKey_15" enginecode="#45" style="key_button" style="key_button_16key"/>
+                <ButtonKey textid="page_16key_ButtonKey_16" enginecode="#46" style="key_button" style="key_button_16key"/>
+                <ButtonBase style="key_123" style="func_button_16key"/>
+            </TileLayout>
+            <HorizontalLayout childpadding="6">
+                <ButtonBase style="key_zhong" style="func_button_16key"/>                
+                <ButtonKey style="key_space" enginecode="#20" width="990" style="key_button_16key"/>
+                <ButtonBase style="key_symbol" style="func_button_16key"/>
+            </HorizontalLayout>
+        </VerticalLayout>
+    </VerticalLayout>
+</Window>

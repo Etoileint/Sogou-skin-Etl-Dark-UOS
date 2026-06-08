@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <VerticalLayout name="page_handinput_full">
+        <Include source="container_toolbars.xml"/>
+
+        <VerticalLayout inset="6,12,6,6" childpadding="3">
+            <HorizontalLayout childpadding="2">
+                <ButtonBase style="key_handinput_full" width="246"/>
+                <ButtonKey textid="page_handinputFull_ButtonKey_1" style="key_button"/>
+                <ButtonKey textid="page_handinputFull_ButtonKey_2" style="key_button"/>
+                <ButtonKey textid="page_handinputFull_ButtonKey_3" style="key_button"/>
+                <ButtonKey textid="page_handinputFull_ButtonKey_4" style="key_button"/>
+                <ButtonKey textid="page_handinputFull_ButtonKey_5" style="key_button"/>
+                <ButtonKey textid="page_handinputFull_ButtonKey_6" style="key_button"/>
+                <ButtonKey textid="page_handinputFull_ButtonKey_7" style="key_button"/>
+                <ButtonKey style="key_delete" enginecode="#08" width="248"/>
+            </HorizontalLayout>
+
+            <HorizontalLayout childpadding="2">
+                <ButtonBase style="key_symbol"/>
+                <ButtonBase style="key_123"/>
+                <ButtonKey style="key_space" enginecode="#20" width="912"/>
+                <ButtonBase style="key_zhong"/>
+                <ButtonKey style="key_enter" enginecode="#0D" width="248"/>
+            </HorizontalLayout>
+        </VerticalLayout>
+
+        <Handinput visible="false" style="handinput_half"/>
+    </VerticalLayout>
+</Window>

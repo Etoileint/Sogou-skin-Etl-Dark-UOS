@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <VerticalLayout>
+        <Include source="container_toolbars.xml"/>
+
+        <HorizontalLayout inset="6,12,6,6" childpadding="3">
+            <VerticalLayout width="1407" anchoralign="center">
+                <Control/>
+                <!-- 展示语音按钮和文本 -->
+                <OptionBase name="voice_switch" width="144" height="144" anchoralign="center" usesmallescale="true" normalimage="img/virtualkeyboard/yuyin.png" pushedimage="img/virtualkeyboard/yuyin_press.png" selectedimage="img/virtualkeyboard/yuyin_ing.png"/>
+                <Label name="voice_tip" font="28" textid="page_asr_Label_voice_tip" anchoralign="center" textcolor="#ff36373b" autocalcwidth="true" autocalcheight="true"/>
+                <Control/>
+                <!-- 下面一排符号等按钮 -->
+                <HorizontalLayout childpadding="3" height="128">
+                    <ButtonBase style="key_symbol" width="164"/>
+                    <ButtonBase style="key_123" width="164"/>
+                    <Button name="btn_menu_voice_mode" textid="page_asr_Button_btn_menu_voice_mode" style="key_multi_func" font="26" textcolor="#ff36373b" width="259"/>
+                    <ButtonKey style="key_space" enginecode="#20" width="358"/>
+                    <ButtonKey style="key_zhong" width="164"/>
+                    <ButtonBase name="btn_menu" style="key_multi_func" width="275">
+                        <HorizontalLayout adapttochildsize="true" anchoralign="center,vcenter" mouse="false" mousechild="false">
+                            <Label name="menu_text" textid="page_asr_Label_menu_text" font="26" textcolor="#ff36373b" autocalcwidth="true" autocalcheight="true"/>
+                            <Label textid="page_asr_Label_3" font="26" textcolor="#ff36373b" autocalcwidth="true" autocalcheight="true"/>
+                            <Control bkimage="file='img/virtualkeyboard/pad_menu_earth.png'" width="32" height="32"/>
+                        </HorizontalLayout>
+                    </ButtonBase>
+                </HorizontalLayout>
+            </VerticalLayout>
+
+            <VerticalLayout childpadding="3">
+                <ButtonKey style="key_delete" enginecode="#08" height="128"/>
+                <Include source="container_punctuationList.xml"/>
+                <ButtonKey style="key_enter" enginecode="#0D" height="128"/>
+            </VerticalLayout>
+
+            <List name="list_menu" style="list_menu" float="true"/>
+            <List name="list_menu_mode" style="list_menu" height="166" float="true">
+                <ListLabelElement textid="page_asr_ListLabelElement_1"/>
+                <ListLabelElement textid="page_asr_ListLabelElement_2"/>
+            </List>
+        </HorizontalLayout>
+    </VerticalLayout>
+</Window>

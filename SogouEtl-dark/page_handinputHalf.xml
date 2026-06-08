@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <VerticalLayout>
+        <Include source="container_toolbars.xml"/>
+        
+        <HorizontalLayout inset="6,12,6,6" childpadding="3">
+            <VerticalLayout width="1407" childpadding="3">
+                <Handinput name="handinput_panel" style="handinput_half"/>
+                <HorizontalLayout childpadding="2">
+                    <ButtonBase style="key_handinput_half" visible="false" width="164"/>
+                    <ButtonBase style="key_symbol" width="164"/>
+                    <ButtonBase style="key_123" width="164"/>
+                    <ButtonKey style="key_space" enginecode="#20"/>
+                    <ButtonBase style="key_zhong" width="164"/>
+                    <ButtonBase name="btn_menu" style="key_multi_func" width="334">
+                        <HorizontalLayout adapttochildsize="true" anchoralign="center,vcenter" mouse="false" mousechild="false">
+                            <Label name="menu_text" textid="page_handinputHalf_Label_menu_text" font="26" textcolor="#ff36373b" autocalcwidth="true" autocalcheight="true"/>
+                            <Label textid="page_handinputHalf_Label_2" font="26" textcolor="#ff36373b" autocalcwidth="true" autocalcheight="true"/>
+                            <Control bkimage="file='img/virtualkeyboard/pad_menu_earth.png'" width="29" height="28"/>
+                        </HorizontalLayout>
+                    </ButtonBase>
+					<ButtonBase name="btn_hand_set" style="func_button" width="164" foreimage="file='img/virtualkeyboard/icon_setting_black.png' size='48,48'"/>
+                </HorizontalLayout>
+            </VerticalLayout>
+
+			<!--
+            <VerticalLayout childpadding="3">
+                <ButtonKey style="key_delete" enginecode="#08" height="85"/>
+                <Include source="container_punctuationList.xml"/>
+                <ButtonKey style="key_enter" enginecode="#0D" height="85"/>
+                <ButtonBase name="btn_hand_set" style="func_button" height="85" foreimage="file='img/virtualkeyboard/icon_setting_black.png' size='48,48'"/>
+            </VerticalLayout>
+			-->
+
+            <VerticalLayout childpadding="3">
+                <ButtonKey style="key_delete" enginecode="#08" height="128"/>
+                <Include source="container_punctuationList.xml"/>
+                <ButtonKey style="key_enter" enginecode="#0D" height="128"/>
+            </VerticalLayout>
+
+            <List name="list_menu" style="list_menu" float="true"/>
+        </HorizontalLayout>
+    </VerticalLayout>
+</Window>

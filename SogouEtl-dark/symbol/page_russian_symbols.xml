@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Window>
+  <VerticalLayout vscrollbarstyle="scrolltype" vscrollbar="true" inset="0,0,30,0">
+    <HorizontalLayout width="360" height="29">
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_1" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_2" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_3" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_4" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_5" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_6" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_7" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_8" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_9" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_10" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_11" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+    </HorizontalLayout>
+    <HorizontalLayout width="360" height="29">
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_12" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_13" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_14" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_15" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_16" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_17" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_18" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_19" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_20" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_21" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_22" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_23" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+    </HorizontalLayout>
+    <HorizontalLayout width="360" height="29">
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_24" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_25" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_26" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_27" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_28" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_29" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_30" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_31" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_32" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+    </HorizontalLayout>
+    <Control height="27" />
+    <HorizontalLayout width="360" height="29">
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_33" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_34" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_35" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_36" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_37" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_38" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_39" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_40" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_41" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_42" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_43" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_44" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+    </HorizontalLayout>
+    <HorizontalLayout width="360" height="29">
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_45" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_46" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_47" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_48" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_49" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_50" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_51" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_52" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_53" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_54" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_55" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_56" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+    </HorizontalLayout>
+    <HorizontalLayout width="360" height="29">
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_57" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_58" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_59" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_60" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_61" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_62" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_63" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_64" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_russian_symbols_Option_op_symbol_65" style="lable_symbol" tooltipid="page_russian_symbols_Option_op_symbol_tooltip" />
+    </HorizontalLayout>
+  </VerticalLayout>
+</Window>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="280,56" mininfo="178,0" caption="0,0,-1,-1">
+    <Font name="14" facename="main_font" size="14"/>
+    <Font name="18" facename="main_font" size="18"/>
+    <VerticalLayout bkcolor="#ff2d2d2d" bordercolor="#ff555555" bordersize="1" adapttochildsize="true" inset="10,4,0,0">
+        <Label float="true" bkimage="file='img/composition/Logo.png' size='42,42' align='right top'"/>
+        
+        <!-- composition -->
+        <HorizontalLayout adapttochildsize="true" anchoralign="left">
+            <Label name="compositionl" textid="window_pc_composition_Label_compositionl" font="14" autocalcwidth="true" autocalcheight="true" textcolor="#ff7cb4ff" align="vcenter"/>
+            <Label width="1" height="20" bkcolor="#ffff6a33"/>
+            <Label name="composition_hint" textid="window_pc_composition_Label_composition_hint" font="14" visible="false" padding="50,0,0,0" autocalcwidth="true" autocalcheight="true" textcolor="#ffbbbbbb" align="vcenter"/>
+            <!-- <Label name="compositionr" textid="window_pc_composition_Label_compositionr" font="14" autocalcwidth="true" autocalcheight="true" textcolor="#ff36373b" align="vcenter"/> -->
+            <Label/>
+        </HorizontalLayout>
+        
+        <!-- line -->
+        <Label height="4"/>
+        <Control height="2" bkcolor="#ff555555" padding="0,0,40,0"/>
+
+        <!-- cands -->
+        <TabLayout adapttochildsize="true" selectedid="1">
+            <VerticalLayout adapttochildsize="true">
+                <HorizontalLayout name="pinyin" height="40" childpadding="2" sliderenable="true">
+                    <Option textid="window_pc_composition_Option_1" selected="true" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_2" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_3" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_4" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_5" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_6" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_7" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_8" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_9" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_10" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_11" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_12" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_13" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_14" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_15" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_16" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_17" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_18" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_19" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_20" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_21" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_22" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_23" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_24" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_25" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_26" style="pc_cand_pinyin"/>
+                    <Option textid="window_pc_composition_Option_27" style="pc_cand_pinyin"/>
+                </HorizontalLayout>
+                <!-- normal cands -->
+                <HorizontalLayout adapttochildsize="true" inset="0,0,0,8">
+                    <HorizontalLayout name="hor_cands" childpadding="14" adapttochildsize="true">
+                        <Option textid="window_pc_composition_Option_28" selected="true" style="pc_cand_item"/>
+                        <Option textid="window_pc_composition_Option_29" style="pc_cand_item"/>
+                        <Option textid="window_pc_composition_Option_30" style="pc_cand_item"/>
+                        <Option textid="window_pc_composition_Option_31" style="pc_cand_item"/>
+                        <Option textid="window_pc_composition_Option_32" style="pc_cand_item"/>
+                        <Option textid="window_pc_composition_Option_33" style="pc_cand_item"/>
+                        <Option textid="window_pc_composition_Option_34" style="pc_cand_item"/>
+                        <Option textid="window_pc_composition_Option_35" style="pc_cand_item"/>
+                        <Option textid="window_pc_composition_Option_36" style="pc_cand_item"/>
+                    </HorizontalLayout>
+                    <Button name="btn_pageup" width="18" padding="14,0,0,0" normalimage="file='img/composition/ArrowsLeft.png' size='18,18'" hotforeimage="file='img/composition/ArrowsLeft_Hover.png' size='18,18'" hotimage="file='img/composition/ArrowBK_Hover.png' size='18,18'" pushedforeimage="file='img/composition/ArrowsLeft_Click.png' size='18,18'" pushedimage="file='img/composition/arrow_bk_hover.png' size='18,18'" disabledimage="file='img/composition/ArrowsLeft_Gray.png' size='18,18'"/>
+                    <Button name="btn_pagedown" width="18" padding="0,0,19,0" normalimage="file='img/composition/ArrowsRight.png' size='18,18'" hotforeimage="file='img/composition/ArrowsRight_Hover.png' size='18,18'" hotimage="file='img/composition/ArrowBK_Hover.png' size='18,18'" pushedforeimage="file='img/composition/ArrowsRight_Click.png' size='18,18'" pushedimage="file='img/composition/arrow_bk_hover.png' size='18,18'" disabledimage="file='img/composition/ArrowsRight_Gray.png' size='18,18'"/>
+                </HorizontalLayout>
+
+            </VerticalLayout>
+        </TabLayout>
+    </VerticalLayout>
+</Window>

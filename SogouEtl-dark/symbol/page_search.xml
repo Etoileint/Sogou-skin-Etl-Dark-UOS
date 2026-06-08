@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+  <VerticalLayout inset="12,10,12,0" name="page_search">
+    <HorizontalLayout adapttochildsize="true"> 
+      <Button name="btn_back" textid="page_search_Button_btn_back" width="40" style="btn_open"/>
+      <Label name="lb_search_result" textid="page_search_Label_lb_search_result" font="font_symbol_7" textcolor="#ff000000" autocalcwidth="true" autocalcheight="true" />
+    </HorizontalLayout>
+    <VerticalLayout name="page_search_result" inset="0,10,12,10"/>
+    <VerticalLayout name="page_search_empty">
+      <Control/>
+      <Control height="100" bkimage="file='img/symbol/icon_empty.png' size='100,100'"/>
+      <Label textid="page_search_Label_2" font="font_symbol_8" textcolor="#990F0F0F" autocalcheight="true" textpadding="0,0,0,0" align="center,vcenter"/>
+      <Control/>
+    </VerticalLayout>
+  </VerticalLayout>
+</Window>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <VerticalLayout style="list_punc">
+        <ButtonKey textid="container_punctuationList_ButtonKey_1" style="list_item_punc" group="punc_lists"/>
+        <ButtonKey textid="container_punctuationList_ButtonKey_2" style="list_item_punc" group="punc_lists"/>
+        <ButtonKey textid="container_punctuationList_ButtonKey_3" style="list_item_punc" group="punc_lists"/>
+        <ButtonKey textid="container_punctuationList_ButtonKey_4" style="list_item_punc" group="punc_lists"/>
+        <ButtonKey textid="container_punctuationList_ButtonKey_5" style="list_item_punc" group="punc_lists"/>
+        <ButtonKey textid="container_punctuationList_ButtonKey_6" style="list_item_punc" group="punc_lists"/>
+        <ButtonKey textid="container_punctuationList_ButtonKey_7" style="list_item_punc" group="punc_lists"/>
+        <ButtonKey textid="container_punctuationList_ButtonKey_8" style="list_item_punc" group="punc_lists"/>
+        <ButtonKey textid="container_punctuationList_ButtonKey_9" style="list_item_punc" group="punc_lists"/>
+        <ButtonKey textid="container_punctuationList_ButtonKey_10" style="list_item_punc" group="punc_lists"/>
+    </VerticalLayout>
+</Window>

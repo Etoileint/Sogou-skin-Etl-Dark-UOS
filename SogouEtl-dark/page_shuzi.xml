@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <VerticalLayout>
+        <Include source="container_toolbars.xml"/>
+
+        <HorizontalLayout inset="6,12,6,6">
+            <VerticalLayout width="277" childpadding="3">
+                <Include source="container_punctuationList.xml"/>
+                <ButtonBase style="key_symbol" height="128"/>
+            </VerticalLayout>
+
+            <VerticalLayout width="1092" childpadding="3">
+                <TileLayout height="390" columns="3" rows="3" childpadding="3" childvpadding="3">
+                    <!-- bordersize="1" bordercolor="#ffff0000" -->
+                    <ButtonKey textid="page_shuzi_ButtonKey_1" style="key_button"/>
+                    <ButtonKey textid="page_shuzi_ButtonKey_2" style="key_button"/>
+                    <ButtonKey textid="page_shuzi_ButtonKey_3" style="key_button"/>
+                    <ButtonKey textid="page_shuzi_ButtonKey_4" style="key_button"/>
+                    <ButtonKey textid="page_shuzi_ButtonKey_5" style="key_button"/>
+                    <ButtonKey textid="page_shuzi_ButtonKey_6" style="key_button"/>
+                    <ButtonKey textid="page_shuzi_ButtonKey_7" style="key_button"/>
+                    <ButtonKey textid="page_shuzi_ButtonKey_8" style="key_button"/>
+                    <ButtonKey textid="page_shuzi_ButtonKey_9" style="key_button"/>
+                </TileLayout>
+                <HorizontalLayout childpadding="5">
+                    <ButtonBase name="btn_back" textid="page_shuzi_ButtonBase_btn_back" style="func_button"/>
+                    <ButtonKey textid="page_shuzi_ButtonKey_10" style="key_button" width="524"/>
+                    <ButtonKey style="key_space" enginecode="#20" style="func_button"/>
+                </HorizontalLayout>
+            </VerticalLayout>
+
+            <VerticalLayout childpadding="3">
+                <ButtonKey style="key_delete" enginecode="#08"/>
+                <ButtonKey textid="page_shuzi_ButtonKey_11" style="func_button"/>
+                <ButtonKey textid="page_shuzi_ButtonKey_12" style="func_button"/>
+                <ButtonKey style="key_enter" enginecode="#0D"/>
+            </VerticalLayout>
+        </HorizontalLayout>
+    </VerticalLayout>
+</Window>

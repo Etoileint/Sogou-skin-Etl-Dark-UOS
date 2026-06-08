@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <VerticalLayout>
+        <Include source="container_toolbars.xml"/>
+        
+        <HorizontalLayout inset="6,12,6,6">
+            <VerticalLayout width="277" childpadding="3">
+                <TabLayout name="tab_pinyinlist">
+                    <Include source="container_punctuationList.xml"/>
+                    <Include source="container_pinyinList.xml"/>
+                </TabLayout>
+                <ButtonBase style="key_symbol" height="128"/>
+            </VerticalLayout>
+
+            <VerticalLayout width="1092" childpadding="3">
+                <TileLayout height="390" columns="3" rows="3" childpadding="3" childvpadding="3">
+                    <!-- bordersize="1" bordercolor="#ffff0000" -->
+                    <ButtonKey textid="page_9key_ButtonKey_1" toptext="1" toasttext="@./1:_-" enginecode="#de" style="key_button"/>
+                    <ButtonKey textid="page_9key_ButtonKey_2" toptext="2" toasttext="abc2ABC" enginecode="#62" style="key_button"/>
+                    <ButtonKey textid="page_9key_ButtonKey_3" toptext="3" toasttext="def3DEF" enginecode="#63" style="key_button"/>
+                    <ButtonKey textid="page_9key_ButtonKey_4" toptext="4" toasttext="ghi4GHI" enginecode="#64" style="key_button"/>
+                    <ButtonKey textid="page_9key_ButtonKey_5" toptext="5" toasttext="jkl5JKL" enginecode="#65" style="key_button"/>
+                    <ButtonKey textid="page_9key_ButtonKey_6" toptext="6" toasttext="mno6MNO" enginecode="#66" style="key_button"/>
+                    <ButtonKey textid="page_9key_ButtonKey_7" toptext="7" toasttext="pqrs7PQRS" enginecode="#67" style="key_button"/>
+                    <ButtonKey textid="page_9key_ButtonKey_8" toptext="8" toasttext="tuv8TUV" enginecode="#68" style="key_button"/>
+                    <ButtonKey textid="page_9key_ButtonKey_9" toptext="9" toasttext="wxyz9WXYZ" enginecode="#69" style="key_button"/>
+                </TileLayout>
+                <HorizontalLayout childpadding="5">
+                    <ButtonBase style="key_123"/>
+                    <ButtonKey style="key_space" enginecode="#20" width="524"/>
+                    <ButtonBase style="key_zhong"/>
+                </HorizontalLayout>
+            </VerticalLayout>
+
+            <VerticalLayout childpadding="3">
+                <ButtonKey style="key_delete" enginecode="#08"/>
+                <ResetKey textid="page_9key_ResetKey_1" style="func_button"/>
+                <ButtonKey textid="page_9key_ButtonKey_10" enginecode="#60" style="func_button"/>
+                <ButtonKey style="key_enter" enginecode="#0D"/>
+            </VerticalLayout>
+        </HorizontalLayout>
+    </VerticalLayout>
+</Window>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <VerticalLayout width="432" height="198" bkcolor="#FFFFFFFF">
+        <HorizontalLayout>
+            <Include source="container_t9_symbols.xml"/>
+            <VerticalLayout width="54">
+                <Button name="btn_sym_pageup" style="sym_key_up"/>
+                <Button name="btn_sym_pagedown" style="sym_key_down"/>
+            </VerticalLayout>
+        </HorizontalLayout>
+        
+        <HorizontalLayout height="50">
+            <Button name="syms_left" width="32" height="32" focusbordersize="2" focusbordercolor="#80FF0000" normalimage="img/virtualkeyboard/t9_pad_sym_left.png" disabledimage="img/virtualkeyboard/t9_pad_sym_left_disable.png"/>
+            <TileLayout name="opt_symbols_page" rows="1" columns="4"/>
+            <Button name="syms_right" width="32" height="32" focusbordersize="2" focusbordercolor="#80FF0000" normalimage="img/virtualkeyboard/t9_pad_sym_right.png" disabledimage="img/virtualkeyboard/t9_pad_sym_rights_disable.png"/>
+        </HorizontalLayout>
+    </VerticalLayout>
+</Window>

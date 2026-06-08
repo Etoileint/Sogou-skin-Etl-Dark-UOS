@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <HorizontalLayout>
+        <TileExLayout name="morecand" inset="1,1,1,1" bordersize="1" bordercolor="#ffe5e5e5" rows="4" columns="6" sliderenable="true" sliderstopslowdown="true" resetscrollpos="false" vscrollbar="true" vscrollbarshow="false"/>
+
+        <VerticalLayout width="228">
+            <CustomKey name="btn_morecand_hide" textid="page_morecand_CustomKey_btn_morecand_hide" style="sym_func_button"/>
+            <ButtonKey style="key_delete" enginecode="#08" style="sym_func_button"/>
+            <ResetKey textid="page_morecand_ResetKey_1" style="func_button" style="sym_func_button"/>
+            <ButtonKey style="key_enter" enginecode="#0D" style="sym_func_button"/>
+        </VerticalLayout>
+    </HorizontalLayout>
+</Window>

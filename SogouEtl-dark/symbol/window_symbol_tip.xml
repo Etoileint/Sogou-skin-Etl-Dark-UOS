@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="72,100" caption="0,0,0,0" title="符号提示">
+  <Font name="font_symbol_9" facename="main_font" size="9"/>
+  <Font name="font_symbol_8" facename="main_font" size="8"/>
+  <Font name="font_symbol_7" facename="main_font" size="7"/>
+  <Font name="font_symbol_6" facename="main_font" size="6"/>
+  
+  <VerticalLayout bkcolor="#FFFFEBE6" bordersize="1" bordercolor="#ffff7846" width="72" height="100" inset="6,0,6,0">
+    <Label name="tip" font="font_symbol_9" textcolor="#ff000000" height="58" align="center"/>
+    <Control height="1" bkcolor="#ffff7846"/>
+    <Label name="tip_name" font="font_symbol_7" textcolor="#ffff7846" height="40" align="center"/>
+  </VerticalLayout>
+</Window>⺋

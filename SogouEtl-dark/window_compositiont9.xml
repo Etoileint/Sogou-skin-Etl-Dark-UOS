@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="1,50">
+  <Font name="cands" facename="main_font" size="14"/>
+  <HorizontalLayout>
+    <Label name="composition" height="50" singleline="true" autocalcheight="true" autocalcwidth="true" maxwidth="432" ellipsis="2" textpadding="36,0,36,5" font="cands" textcolor="#ff36373b" bkimage="file='img/virtualkeyboard/pad_composition.png' corner='20,20,20,20'"/>
+  </HorizontalLayout>
+</Window>

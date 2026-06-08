@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="60,30" caption="0,0,-1,-1">
+  <Font name="language" facename="main_font" size="7"/>
+  <Font name="language_fo" facename="main_font" size="12" bold="true"/>
+  <HorizontalLayout bkcolor="#ff2d2d2d" bordercolor="#ff555555" bordersize="1" adapttochildsize="true">
+    <Label width="31" height="30" bkimage="file='img/status/Logo.png'"/>
+
+    <HorizontalLayout childpadding="6" inset="6,4,6,4" adapttochildsize="true">
+        <Button name="btn_a" tooltipid="A" width="22" height="22" normalimage="file='img/status/Caps.png'" hotimage="file='img/status/Caps_Hover.png'" pushedimage="file='img/status/Caps_Click.png'"/>
+        <Button name="btn_cn" tooltipid="zhcn" width="22" height="22" normalimage="file='img/status/Cn.png'" hotimage="file='img/status/Cn_Hover.png'" pushedimage="file='img/status/Cn_Click.png'"/>
+        <Button name="btn_en" tooltipid="zhcn" width="22" height="22" visible="false" normalimage="file='img/status/En.png'" hotimage="file='img/status/En_Hover.png'" pushedimage="file='img/status/En_Click.png'" disabledimage="file='img/status/En_disable.png'"/>
+        <Button name="btn_fo" tooltipid="zhcn" width="22" height="22" visible="false" textpadding="0,-3,0,0" textid="window_status_Button_btn_fo" font="language_fo" textcolor="#FF2177c7" hottextcolor="#ffff6a33" pushedtextcolor="#ffff6a33"/>
+        
+        <Button name="btn_cn_sym" tooltipid="zhcnsym" width="22" height="22" normalimage="file='img/status/Cn_Symble.png'" hotimage="file='img/status/Cn_Symble_Hover.png'" pushedimage="file='img/status/Cn_Symble_Click.png'"/>
+        <Button name="btn_en_sym" tooltipid="zhcnsym" width="22" height="22" visible="false" normalimage="file='img/status/En_Symble.png'" hotimage="file='img/status/En_Symble_Hover.png'" pushedimage="file='img/status/En_Symble_Click.png'" disabledimage="file='img/status/En_Symble_disable.png'"/>
+
+        <Button name="btn_jian" tooltipid="fan" width="22" height="22" normalimage="file='img/status/Jian.png'" hotimage="file='img/status/Jian_Hover.png'" pushedimage="file='img/status/Jian_Click.png'" disabledimage="file='img/status/Jian_disable.png'"/>
+        <Button name="btn_fan" tooltipid="fan" width="22" height="22" visible="false" normalimage="file='img/status/Fan.png'" hotimage="file='img/status/Fan_Hover.png'" pushedimage="file='img/status/Fan_Click.png'" disabledimage="file='img/status/Fan_disable.png'"/>
+
+        <Option name="btn_mode" tooltipid="mode" width="22" height="22" normalimage="file='img/status/Mode.png'" hotimage="file='img/status/Mode_Hover.png'" pushedimage="file='img/status/Mode_Click.png'" selectedimage="file='img/status/Mode_Click.png'"/>
+        <Option name="btn_language" tooltipid="language" autocalcwidth="true" height="22" textpadding="10,0,10,0" visible="false" textid="window_status_Option_btn_language" font="language" textcolor="#FF2177c7" pushedtextcolor="#FFFFFFFF" selectedtextcolor="#FFFFFFFF"
+        normalimage="file='img/status/Key_languages1_normal.png' corner='20,20,20,20'" hotimage="file='img/status/Key_languages1_hover.png'" pushedimage="file='img/status/Key _languages1_click.png'" selectedimage="file='img/status/Key_languages1_click.png'"/>
+
+        <Option name="btn_keybord" tooltipid="keyboard" width="22" height="22" normalimage="file='img/status/Keyboard.png'" hotimage="file='img/status/Keyboard_Hover.png'" pushedimage="file='img/status/Keyboard_Click.png'" selectedimage="file='img/status/Keyboard_Click.png'"/>
+
+        <Button name="btn_full_sym" tooltipid="full" width="22" height="22" normalimage="file='img/status/Full.png'" hotimage="file='img/status/Full_Hover.png'" pushedimage="file='img/status/Full_Click.png'"/>
+        <Button name="btn_half_sym" tooltipid="full" width="22" height="22" visible="false" normalimage="file='img/status/Half.png'" hotimage="file='img/status/Half_Hover.png'" pushedimage="file='img/status/Half_Click.png'"/>
+        
+        <!-- hotimage="file='img/status/Speech_Hover.png'" pushedimage="file='img/status/Speech_Click.png'"  selectedimage="file='img/status/Speech_Click.png'" -->
+        <Option name="btn_voice" visible="false" tooltipid="zhcnsym" width="22" height="22" normalimage="file='img/status/Speech.png'"/>
+
+        <Button name="btn_symbol" visible="false" tooltipid="symbol" width="22" height="22" normalimage="file='img/status/icon_symbol.png'" hotimage="file='img/status/icon_symbol_hover.png'"/>
+        <!-- hotimage="file='img/status/Setting_Hotruever.png'" pushedimage="file='img/status/Setting_Click.png'" -->
+        <Button name="btn_set" tooltipid="set" width="22" height="22" normalimage="file='img/status/Setting.png'" hotimage="file='img/status/Setting_Hover.png'" />
+
+    </HorizontalLayout>
+
+  </HorizontalLayout>
+</Window>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <VerticalLayout>
+        <Include source="container_toolbars.xml"/>
+        
+        <VerticalLayout inset="6,12,6,6" childpadding="3">
+            <HorizontalLayout childpadding="2">
+                <ButtonKey name="Q" textid="page_26keyEnglish_ButtonKey_Q" toptext="1" toasttext="1Qq" enginecode="#51" style="key_button"/>
+                <ButtonKey name="W" textid="page_26keyEnglish_ButtonKey_W" toptext="2" toasttext="W2w" enginecode="#57" style="key_button"/>
+                <ButtonKey name="E" textid="page_26keyEnglish_ButtonKey_E" toptext="3" toasttext="E3e" enginecode="#45" style="key_button"/>
+                <ButtonKey name="R" textid="page_26keyEnglish_ButtonKey_R" toptext="4" toasttext="R4r" enginecode="#52" style="key_button"/>
+                <ButtonKey name="T" textid="page_26keyEnglish_ButtonKey_T" toptext="5" toasttext="T5t" enginecode="#54" style="key_button"/>
+                <ButtonKey name="Y" textid="page_26keyEnglish_ButtonKey_Y" toptext="6" toasttext="Y6y" enginecode="#59" style="key_button"/>
+                <ButtonKey name="U" textid="page_26keyEnglish_ButtonKey_U" toptext="7" toasttext="U7u" enginecode="#55" style="key_button"/>
+                <ButtonKey name="I" textid="page_26keyEnglish_ButtonKey_I" toptext="8" toasttext="I8i" enginecode="#49" style="key_button"/>
+                <ButtonKey name="O" textid="page_26keyEnglish_ButtonKey_O" toptext="9" toasttext="O9o" enginecode="#4f" style="key_button"/>
+                <ButtonKey name="P" textid="page_26keyEnglish_ButtonKey_P" toptext="0" toasttext="pP0" enginecode="#50" style="key_button"/>
+            </HorizontalLayout>
+
+            <HorizontalLayout inset="88,0,88,0" childpadding="2">
+                <ButtonKey name="A" textid="page_26keyEnglish_ButtonKey_A" toptext="~" toasttext="~Aa" enginecode="#41" style="key_button"/>
+                <ButtonKey name="S" textid="page_26keyEnglish_ButtonKey_S" toptext="!" toasttext="S!s" enginecode="#53" style="key_button"/>
+                <ButtonKey name="D" textid="page_26keyEnglish_ButtonKey_D" toptext="@" toasttext="D@d" enginecode="#44" style="key_button"/>
+                <ButtonKey name="F" textid="page_26keyEnglish_ButtonKey_F" toptext="#" toasttext="F#f" enginecode="#46" style="key_button"/>
+                <ButtonKey name="G" textid="page_26keyEnglish_ButtonKey_G" toptext="%" toasttext="G%g" enginecode="#47" style="key_button"/>
+                <ButtonKey name="H" textid="page_26keyEnglish_ButtonKey_H" toptext="'" toasttext="H'h" enginecode="#48" style="key_button"/>
+                <ButtonKey name="J" textid="page_26keyEnglish_ButtonKey_J" toptext="&" toasttext="J&j" enginecode="#4a" style="key_button"/>
+                <ButtonKey name="K" textid="page_26keyEnglish_ButtonKey_K" toptext="*" toasttext="K*k" enginecode="#4b" style="key_button"/>
+                <ButtonKey name="L" textid="page_26keyEnglish_ButtonKey_L" toptext="?" toasttext="lL?" enginecode="#4c" style="key_button"/>
+            </HorizontalLayout>
+
+            <HorizontalLayout childpadding="2">
+                <OptionBase name="opt_en26_shift" style="key_shift" width="246"/>
+                <ButtonKey name="Z" textid="page_26keyEnglish_ButtonKey_Z" toptext="(" toasttext="(Zz" enginecode="#5a" style="key_button"/>
+                <ButtonKey name="X" textid="page_26keyEnglish_ButtonKey_X" toptext=")" toasttext="X)x" enginecode="#58" style="key_button"/>
+                <ButtonKey name="C" textid="page_26keyEnglish_ButtonKey_C" toptext="-" toasttext="C-c" enginecode="#43" style="key_button"/>
+                <ButtonKey name="V" textid="page_26keyEnglish_ButtonKey_V" toptext="_" toasttext="V_v" enginecode="#56" style="key_button"/>
+                <ButtonKey name="B" textid="page_26keyEnglish_ButtonKey_B" toptext=":" toasttext="B:b" enginecode="#42" style="key_button"/>
+                <ButtonKey name="N" textid="page_26keyEnglish_ButtonKey_N" toptext=";" toasttext="N;n" enginecode="#4e" style="key_button"/>
+                <ButtonKey name="M" textid="page_26keyEnglish_ButtonKey_M" toptext="/" toasttext="mM/" enginecode="#4d" style="key_button"/>
+                <ButtonKey style="key_delete" enginecode="#08" width="248"/>
+            </HorizontalLayout>
+
+            <HorizontalLayout childpadding="2">
+                <ButtonBase style="key_symbol"/>
+                <ButtonBase style="key_123"/>
+                <OptionBase name="opt_word" style="key_word"/>
+                <ButtonKey textid="page_26keyEnglish_ButtonKey_27" style="key_button" enginecode="#bc"/>/>
+                <ButtonKey style="key_space" enginecode="#20" width="411"/>
+                <ButtonKey textid="page_26keyEnglish_ButtonKey_28" style="key_button" enginecode="#be"/>
+                <ButtonKey name="btn_english" style="key_english"/>
+                <ButtonKey style="key_enter" enginecode="#0D" width="248"/>
+            </HorizontalLayout>
+        </VerticalLayout>
+
+        <HorizontalLayout name="toast_word" visible="false" width="320" height="138" inset="20,20,20,20" float="true" bkimage="file='img/virtualkeyboard/pad_key_1_press_l.png' corner='20,30,20,30'">
+            <Label width="98" height="98" bkimage="img/virtualkeyboard/pad_word_selected.png"/>
+            <Label name="toast_word_text" textid="page_26keyEnglish_Label_toast_word_text" font="32" textcolor="#ffffffff" align="left"/>
+        </HorizontalLayout>
+    </VerticalLayout>
+</Window>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="432,148" caption="0,0,432,148">
+  <Font name="symbol" facename="main_font" size="14"/>
+  <Font name="candsfont" facename="main_font" size="20"/>
+
+  <Style name="sym_key_up" focusbordersize="2" focusbordercolor="#80FF0000" foreimage="file='img/virtualkeyboard/t9_pad_sym_up.png' size='32,32'" disabledforeimage="file='img/virtualkeyboard/t9_pad_sym_up_disable.png' size='32,32'" style="sym_func_button"/>
+  <Style name="sym_key_down" focusbordersize="2" focusbordercolor="#80FF0000" foreimage="file='img/virtualkeyboard/t9_pad_sym_down.png' size='32,32'" disabledforeimage="file='img/virtualkeyboard/t9_pad_sym_down_disable.png' size='32,32'" style="sym_func_button"/>
+  <Style name="list_item" font="symbol" textcolor="#ff36373b" selectedtextcolor="#FFFD6A35" 
+  pushedimage="file='img/virtualkeyboard/pad_key_press.png' corner='6,6,6,6'" group="pinyincands"
+  selectedimage="file='img/virtualkeyboard/pad_key_press.png' corner='6,6,6,6'"/>
+  <Style name="cand_item" autocalcwidth="true" userdata="canditem" textpadding="5,0,5,0" sliderandselected="true" font="candsfont" textcolor="#ff36373a" selectedtextcolor="#FFFD6A35"/>
+  <TabLayout name="tab_keyboard" adapttochildsize="true">
+      <Include source="page_t9_cands.xml" name="composition"/>                <!-- id=0 -->
+      <Include source="page_t9_symbols.xml" name="symbols"/>            <!-- id=1 -->
+  </TabLayout>
+</Window>

@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Window>
+  <VerticalLayout vscrollbarstyle="scrolltype" vscrollbar="true" inset="0,0,30,0">
+    <HorizontalLayout width="360" height="29">
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_1" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_2" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_3" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_4" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_5" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_1" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_6" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_2" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_7" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_3" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_8" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_4" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_9" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_5" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_10" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_6" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_11" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_7" />
+    </HorizontalLayout>
+    <HorizontalLayout width="360" height="29">
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_12" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_8" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_13" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_9" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_14" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_10" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_15" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_11" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_16" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_12" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_17" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_13" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_18" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_14" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_19" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_15" />
+    </HorizontalLayout>
+    <Control height="27" />
+    <HorizontalLayout width="360" height="29">
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_20" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_16" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_21" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_17" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_22" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_18" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_23" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_19" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_24" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_20" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_25" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_21" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_26" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_22" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_27" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_23" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_28" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_24" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_29" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_25" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_30" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_26" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_31" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_27" />
+    </HorizontalLayout>
+    <HorizontalLayout width="360" height="29">
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_32" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_28" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_33" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_29" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_34" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_30" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_35" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_31" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_36" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_32" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_37" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_33" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_38" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_34" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_39" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_35" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_40" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_36" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_41" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_37" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_42" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_38" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_43" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_39" />
+    </HorizontalLayout>
+    <HorizontalLayout width="360" height="29">
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_44" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_40" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_45" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_41" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_46" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_42" />
+      <Option name="op_symbol" textid="page_english_symbols_Option_op_symbol_47" style="lable_symbol" tooltipid="page_english_symbols_Option_op_symbol_tooltip_43" />
+    </HorizontalLayout>
+  </VerticalLayout>
+</Window>

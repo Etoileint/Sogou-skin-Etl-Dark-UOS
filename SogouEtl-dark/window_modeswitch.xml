@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="500,101">
+    <Font name="14" facename="main_font" size="7"/>
+
+    <VerticalLayout bkcolor="#ff2d2d2d" bordercolor="#ff555555" bordersize="1">
+        <HorizontalLayout inset="3,16,3,0" childpadding="2">
+            <ButtonBase name="btn_switch_left" width="18" height="18" usesmallescale="true" normalimage="img/status/ArrowsLeft3.png" hotimage="img/status/ArrowsLeft3_Hover.png" pushedimage="img/status/ArrowsLeft3_Click.png" disabledimage="img/status/ArrowsLeft3_Gray.png"/>
+            <TileLayout name="switch_container" columns="4" rows="1" pageendwithpadding="true" usewholepage="true"/>
+            <ButtonBase name="btn_switch_right" width="18" height="18" usesmallescale="true" normalimage="img/status/ArrowsRight3.png" hotimage="img/status/ArrowsRight3_Hover.png" pushedimage="img/status/ArrowsRight3_Click.png" disabledimage="img/status/ArrowsRight3_Gray.png"/>    
+            <Label name="error_tip" visible="false" float="true" bkimage="file='img/virtualkeyboard/bk_modotip.png' corner='17,17,17,17'" textid="window_modeswitch_Label_error_tip" font="14" textcolor="#FFFFFFFF" width="192" height="34" textpadding="21,7,12,7"/>
+        </HorizontalLayout>
+
+        <HorizontalLayout float="true" pos="1,1,500,25" inset="6,1,4,0">
+            <Label width="18" height="18" bkimage="file='img/status/Logo.png'"/>
+            <Control width="6"/>
+            <Label width="56" textid="mode" font="14" textcolor="#FFbbbbbb" textpadding="0,0,0,2"/>
+            <Control/>
+            <ButtonBase name="closebtn" width="24" height="24" normalimage="file='img/status/Close.png'" hotimage="file='img/status/Close_Hover.png'" pushedimage="file='img/status/Close_Click.png'"/>
+        </HorizontalLayout>
+    </VerticalLayout>
+</Window>

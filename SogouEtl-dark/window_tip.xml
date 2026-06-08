@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="1,68">
+  <Font name="16" facename="main_font" size="16"/>
+  <HorizontalLayout>
+    <Label name="tip" height="68" singleline="true" autocalcheight="true" autocalcwidth="true" maxwidth="600" ellipsis="2" textpadding="6,2,6,2" font="36" textcolor="#ff36373b" bkimage="file='img/virtualkeyboard/pad_composition.png' corner='20,20,20,20'"/>
+  </HorizontalLayout>
+</Window> 

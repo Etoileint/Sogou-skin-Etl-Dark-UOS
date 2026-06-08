@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <VerticalLayout name="pinyinlist" style="list_punc">
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+        <Option style="list_item"/>
+    </VerticalLayout>
+</Window>

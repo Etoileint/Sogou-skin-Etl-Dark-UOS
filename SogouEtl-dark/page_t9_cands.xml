@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <VerticalLayout adapttochildsize="true">
+        <HorizontalLayout name="pinyin" width="432" height="68" bkcolor="#FFFFFFFF" sliderenable="true" inset="16,0,16,0" childpadding="18">
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+            <Option style="list_item"/>
+        </HorizontalLayout>
+        <HorizontalLayout bkcolor="#FFE6E9F0" width="432" height="80" inset="5,0,5,0">
+            <Button name="cands_left" width="32" height="32" normalimage="img/virtualkeyboard/t9_pad_sym_left.png" disabledimage="img/virtualkeyboard/t9_pad_sym_left_disable.png"/>
+            <HorizontalLayout name="candslist" sliderenable="true" childpadding="16" inset="10,0,10,0"/>
+            <Button name="cands_right" width="32" height="32" normalimage="img/virtualkeyboard/t9_pad_sym_right.png" disabledimage="img/virtualkeyboard/t9_pad_sym_rights_disable.png"/>
+        </HorizontalLayout>
+    </VerticalLayout>
+</Window>

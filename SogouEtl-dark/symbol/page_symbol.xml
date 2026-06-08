@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+  <VerticalLayout name="page_symbol">
+    <!-- 最近使用 -->
+   <VerticalLayout inset="12,10,0,0" adapttochildsize="true">
+       <Label textid="page_symbol_Label_1" font="font_symbol_7" textcolor="#ff000000" autocalcwidth="true" autocalcheight="true" />
+       <HorizontalLayout name="hl_parent" inset="0,10,0,0" adapttochildsize="true">
+         <Option name="op_symbol" style="lable_symbol_history"/>
+         <Option name="op_symbol" style="lable_symbol_history"/>
+         <Option name="op_symbol" style="lable_symbol_history"/>
+         <Option name="op_symbol" style="lable_symbol_history"/>
+         <Option name="op_symbol" style="lable_symbol_history"/>
+         <Option name="op_symbol" style="lable_symbol_history"/>
+         <Option name="op_symbol" style="lable_symbol_history"/>
+         <Option name="op_symbol" style="lable_symbol_history"/>
+         <Option name="op_symbol" style="lable_symbol_history"/>
+         <Option name="op_symbol" style="lable_symbol_history"/> 
+         <Option name="op_symbol" style="lable_symbol_history"/>
+         <Option name="op_symbol" style="lable_symbol_history"/>
+         <Option name="op_symbol" style="lable_symbol_history"/>
+         <Option name="op_symbol" style="lable_symbol_history"/>
+         <Option name="op_symbol" style="lable_symbol_history"/>
+         <Option name="op_symbol" style="lable_symbol_history"/>
+         <Option name="op_symbol" style="lable_symbol_history"/>
+ 
+         <Button name="btn_clear_history" padding="5,0,0,0" width="26" height="26" anchoralign="right" normalimage="img/symbol/delete_keg_default.png" hotimage="img/symbol/delete_keg_hover.png" pushedimage="img/symbol/delete_keg_click.png" />
+       </HorizontalLayout>
+   </VerticalLayout>
+   <!-- 分类+符号 -->
+   <HorizontalLayout inset="12,0,0,0"> 
+     <Container padding="0,12,0,12" width="80">
+       <VerticalLayout width="80" height="288" bkcolor="#FFF2F4F7">
+         <Option textid="page_symbol_Option_1" style="left_option_symbol" selected="true" bindtabindex="0" />
+         <Option textid="page_symbol_Option_2" style="left_option_symbol" bindtabindex="1"/>
+         <Option textid="page_symbol_Option_3" style="left_option_symbol" bindtabindex="2"/>
+         <Option textid="page_symbol_Option_4" style="left_option_symbol" bindtabindex="3"/>
+         <Option textid="page_symbol_Option_5" style="left_option_symbol" bindtabindex="4"/>
+         <Option textid="page_symbol_Option_6" style="left_option_symbol" bindtabindex="5"/>
+         <Option textid="page_symbol_Option_7" style="left_option_symbol" bindtabindex="6"/>
+         <Option textid="page_symbol_Option_8" style="left_option_symbol" bindtabindex="7"/>
+         <Option textid="page_symbol_Option_9" style="left_option_symbol" bindtabindex="8"/>
+         <Option textid="page_symbol_Option_10" style="left_option_symbol" bindtabindex="9"/>
+         <Option textid="page_symbol_Option_11" style="left_option_symbol" bindtabindex="10"/>
+         <Option textid="page_symbol_Option_12" style="left_option_symbol" bindtabindex="11"/>
+       </VerticalLayout>
+     </Container>
+     <TabLayout name="tab_page" inset="12,12,0,12">
+       <Include source="page_special_symbols.xml"/>
+       <Include source="page_punctuation.xml"/>
+       <Include source="page_number_symbols.xml"/>
+       <Include source="page_number_unit.xml"/>
+       <Include source="page_greek_latin.xml"/>
+       <Include source="page_pinyin_zhuyin.xml"/>
+       <Include source="page_chinese_symbols.xml"/>
+       <Include source="page_english_symbols.xml"/>
+       <Include source="page_japanese_symbols.xml"/>
+       <Include source="page_korean_symbols.xml"/>
+       <Include source="page_russian_symbols.xml"/>
+       <Include source="page_tab_character.xml"/>
+     </TabLayout>
+   </HorizontalLayout> 
+  </VerticalLayout>
+</Window>

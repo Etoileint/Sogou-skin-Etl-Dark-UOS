@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="440,341">
+  <Font name="16" facename="main_font" size="14" bold="true"/>
+  <Font name="14" facename="main_font" size="12"/>
+  <Style name="option_single" font="14" textpadding="20,0,0,0" autocalcwidth="true" autocalcheight="true" 
+      foreimage="file='img/virtualkeyboard/single-default.png' size='15,15' align='left'" 
+      selectedforeimage="file='img/virtualkeyboard/single-select-default.png' size='15,15' align='left'"/>
+  <VerticalLayout bkimage="file='img/virtualkeyboard/pad_composition.png' corner='20,20,20,20'" inset="20,16,16,20">
+    <HorizontalLayout height="30">
+      <Label width="29" height="29" bkimage="file='img/virtualkeyboard/set_logo.png' size='29,29'"/>
+      <Control width="4"/>
+      <Label textid="window_handinput_set_Label_1" autocalcwidth="true" autocalcheight="true" font="16" textcolor="#ff333333"/>
+      <Control/>
+      <Button name="close" width="28" height="28" normalimage="img/virtualkeyboard/set_close_default.png" hotimage="img/virtualkeyboard/set_close_hover.png" pushedimage="img/virtualkeyboard/set_close_hover.png"/>
+    </HorizontalLayout>
+    <Label textid="window_handinput_set_Label_2" align="left|bottom" height="43" font="16" textcolor="#ff333333"/>
+    <HorizontalLayout height="36">
+      <Label textid="window_handinput_set_Label_3" width="70" padding="0,12,0,0" font="14" textcolor="#ff666666" align="left" />
+      <HorizontalLayout adapttochildsize="true" inset="0,16,0,0">
+        <Option name="color1" userdata="#ff000000" width="46" height="16" group="color_set" selectedimage="file='img/virtualkeyboard/set_choose_red.png' corner='4,4,4,4'">
+          <Control width="40" height="12" padding="3,2,0,0" bkimage="file='img/virtualkeyboard/set_black.png' corner='4,4,4,4'"/>
+        </Option>
+        <Control width="10"/>
+        <Option name="color2" userdata="#ffaaaaaa" width="46" height="16" group="color_set" selectedimage="file='img/virtualkeyboard/set_choose_red.png' corner='4,4,4,4'">
+          <Control width="40" height="12" padding="3,2,0,0" bkimage="file='img/virtualkeyboard/set_grey.png' corner='4,4,4,4'"/>
+        </Option>
+        <Control width="10"/>
+        <Option name="color3" userdata="#ffff1b00" width="46" height="16" group="color_set" selectedimage="file='img/virtualkeyboard/set_choose_red.png' corner='4,4,4,4'">
+          <Control width="40" height="12" padding="3,2,0,0" bkimage="file='img/virtualkeyboard/set_red.png' corner='4,4,4,4'"/>
+        </Option>
+        <Control width="10"/>
+        <Option name="color4" userdata="#ff26b909" width="46" height="16" group="color_set" selectedimage="file='img/virtualkeyboard/set_choose_red.png' corner='4,4,4,4'">
+          <Control width="40" height="12" padding="3,2,0,0" bkimage="file='img/virtualkeyboard/set_green.png' corner='4,4,4,4'"/>
+        </Option>
+        <Control width="10"/>
+        <Option name="color5" userdata="#ff3f79fd" width="46" height="16" group="color_set" selectedimage="file='img/virtualkeyboard/set_choose_red.png' corner='4,4,4,4'">
+          <Control width="40" height="12" padding="3,2,0,0" bkimage="file='img/virtualkeyboard/set_blue.png' corner='4,4,4,4'"/>
+        </Option>
+      </HorizontalLayout>
+    </HorizontalLayout>
+
+    <HorizontalLayout adapttochildsize="true" padding="0,20,0,0">
+      <Label textid="window_handinput_set_Label_4" width="76" height="32" font="14" textcolor="#ff666666" align="left"/>
+      <HorizontalLayout adapttochildsize="true">
+        <Option name="hand_width_6" userdata="6" group="hand_width_set" textid="window_handinput_set_Option_hand_width_6" style="option_single"/>
+        <Control width="20"/>
+        <Option name="hand_width_8" userdata="8" group="hand_width_set" textid="window_handinput_set_Option_hand_width_8" style="option_single"/>
+        <Control width="20"/>
+        <Option name="hand_width_10" userdata="10" group="hand_width_set" textid="window_handinput_set_Option_hand_width_10" style="option_single"/>
+      </HorizontalLayout>
+    </HorizontalLayout>
+
+    <Label textid="window_handinput_set_Label_5" align="left|bottom" height="46" font="16" textcolor="#ff333333"/>
+    <HorizontalLayout adapttochildsize="true" padding="0,16,0,0">
+      <Label textid="window_handinput_set_Label_6" width="76" height="32" font="14" textcolor="#ff666666" align="left"/>
+      <HorizontalLayout adapttochildsize="true">
+        <Option name="hand_speed_800" userdata="800" group="hand_speed_set" textid="window_handinput_set_Option_hand_speed_800" style="option_single"/>
+        <Control width="20"/>
+        <Option name="hand_speed_1500" userdata="1500" group="hand_speed_set" textid="window_handinput_set_Option_hand_speed_1500" style="option_single"/>
+        <Control width="20"/>
+        <Option name="hand_speed_2500" userdata="2500" group="hand_speed_set" textid="window_handinput_set_Option_hand_speed_2500" style="option_single"/>
+      </HorizontalLayout>
+    </HorizontalLayout>
+    <HorizontalLayout height="48" inset="0,16,0,0">
+      <Control/>
+      <Button name="close" width="80" height="32" textid="window_handinput_set_Button_close" font="14" textcolor="#ff333333" normalimage="img/virtualkeyboard/set_btn_normal.png" hotimage="img/virtualkeyboard/set_btn_click.png" pushedimage="img/virtualkeyboard/set_btn_click.png"/>
+      <Control/>
+    </HorizontalLayout>
+  </VerticalLayout>
+</Window>

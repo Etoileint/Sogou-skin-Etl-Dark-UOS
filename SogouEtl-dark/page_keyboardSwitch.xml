@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <VerticalLayout>
+        <Include source="container_toolbars.xml"/>
+
+        <Container inset="175,43,175,94">
+            <TileLayout name="container_switchbtn" resetscrollpos="false" columns="4" rows="2" childpadding="10" childvpadding="10" pageendwithpadding="true" usewholepage="true">
+            </TileLayout>
+        </Container>
+
+        <ButtonBase name="btn_switch_left" float="true" pos="64,332,108,376" usesmallescale="true" normalimage="img/virtualkeyboard/ArrowsLeft3.png" hotimage="img/virtualkeyboard/ArrowsLeft3_Hover.png" pushedimage="img/virtualkeyboard/ArrowsLeft3_Click.png" disabledimage="img/virtualkeyboard/ArrowsLeft3_Gray.png"/>
+        <ButtonBase name="btn_switch_right" float="true" pos="1560,332,1604,376" usesmallescale="true" normalimage="img/virtualkeyboard/ArrowsRight3.png" hotimage="img/virtualkeyboard/ArrowsRight3_Hover.png" pushedimage="img/virtualkeyboard/ArrowsRight3_Click.png" disabledimage="img/virtualkeyboard/ArrowsRight3_Gray.png"/>
+        
+        <Label name="error_tip" visible="false" float="true" bkimage="file='img/virtualkeyboard/bk_modotip.png' corner='20,20,20,20'" textid="page_keyboardSwitch_Label_error_tip" font="32" textcolor="#FFFFFFFF" width="800" height="80" textpadding="40,0,40,0" anchoralign="center|vcenter"/>
+    </VerticalLayout>
+</Window>

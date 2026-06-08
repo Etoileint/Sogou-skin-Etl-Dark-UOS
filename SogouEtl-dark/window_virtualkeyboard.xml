@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="1668,665" caption="0,0,1600,100">
+  <Font name="80" facename="main_font" size="80"/>
+  <Font name="30" facename="main_font" size="30"/>
+  <Font name="24" facename="main_font" size="24"/>
+  <Font name="22" facename="main_font" size="22"/>
+  <Font name="36" facename="main_font" size="36"/>
+  <Font name="32" facename="main_font" size="32"/>
+  <Font name="28" facename="main_font" size="28"/>
+  <Font name="26" facename="main_font" size="26"/>
+  <Font name="20" facename="main_font" size="20"/>
+  <Font name="16" facename="main_font" size="16"/>
+  <Font name="14" facename="main_font" size="14"/>
+  <Font name="12" facename="main_font" size="12"/>
+  <Font name="switch" facename="main_font" size="24"/>
+  <Font name="cand" facename="main_font" size="45"/>
+  <Font name="symbol" facename="main_font" size="36"/>
+  <VerticalLayout bkcolor="#ff2d2d2d">
+    <HorizontalLayout visible="false" name="composition_box" width="1668" height="68" sliderenable="true" bkimage="file='img/virtualkeyboard/pad_composition.png' corner='20,20,20,20'">
+	  <Button name="composition" visible="false" singleline="true" autocalcwidth="true" textpadding="36,0,36,5" font="36" textcolor="#ff36373b"/>
+	</HorizontalLayout>
+	<KbdTabLayout name="tab_keyboard" width="1668" height="665" saveid="0,1,2,3,4,5,6,11" homepageid="0,1,2,3,4,5">
+        <Include source="page_9key.xml" name="9key"/>                <!-- id=0 -->
+        <Include source="page_26keyZhong.xml" name="26keyZhong"/>          <!-- id=1 -->
+        <Include source="page_handinputHalf.xml" name="handinputHalf"/>       <!-- id=2 -->
+        <Include source="page_wubi.xml" name="wubi"/>                <!-- id=3 -->
+        <Include source="page_bihua.xml" name="bihua"/>               <!-- id=4 -->
+        <Include source="page_handinputFull.xml" name="handinputFull"/>       <!-- id=5 -->
+        <Include source="page_26keyEnglish.xml" name="26keyEnglish"/>        <!-- id=6 -->
+        <Include source="page_shuzi.xml" name="shuzi" userdata="KeyInputNotChangePage"/>               <!-- id=7 -->
+        <Include source="page_keyboardSwitch.xml" name="keyboardSwitch"/>      <!-- id=8 -->
+        <Include source="page_symbols.xml" name="page_symbols"/>             <!-- id=9 -->
+        <Include source="page_morecand.xml" name="page_morecand"/>                         <!-- id=10 -->
+        <Include source="page_multiLanguage.xml" name="multilanguage"/>   <!-- id=11 -->
+        <!-- <Include source="page_multiLanguage_full.xml" name="multilanguage"/>   id=12 -->
+        <Include source="page_asr.xml" name="asr"/>
+        <Include source="page_16key.xml" name="16key"/>
+        <Include source="page_rarekeyboard.xml" name="rarekeyboard"/>
+    </KbdTabLayout>
+    <Toast name="toast" float="true" style="container_toast" visible="false"/>
+    <Include source="page_rare_tip.xml" name="page_rare_tip" float="true" visible="false"/>
+  </VerticalLayout>
+</Window>

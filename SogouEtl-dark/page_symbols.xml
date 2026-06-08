@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <VerticalLayout>
+        <HorizontalLayout inset="1,1,1,1" bordersize="1" bordercolor="#ffe5e5e5">
+            <Include source="container_symbols.xml"/>
+            <VerticalLayout width="228">
+                <ButtonBase name="btn_back" textid="page_symbols_ButtonBase_btn_back" style="sym_func_button"/>
+                <ButtonBase name="btn_sym_pageup" style="sym_key_up"/>
+                <ButtonBase name="btn_sym_pagedown" style="sym_key_down"/>
+                <OptionBase name="btn_sym_lock" style="sym_key_lock"/>
+            </VerticalLayout>
+        </HorizontalLayout>
+         
+        <HorizontalLayout name="opt_symbols_page" height="129" sliderenable="true">
+        </HorizontalLayout>
+    </VerticalLayout>
+</Window>

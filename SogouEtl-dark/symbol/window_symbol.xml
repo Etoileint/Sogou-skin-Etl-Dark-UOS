@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="500,412" caption="0,0,500,35" title="符号大全">
+  <Font name="font_symbol_9" facename="main_font" size="9"/>
+  <Font name="font_symbol_8" facename="main_font" size="8"/>
+  <Font name="font_symbol_7" facename="main_font" size="7"/>
+  <Font name="font_symbol_6" facename="main_font" size="6"/>
+
+  <Control>
+      <VerticalLayout bkcolor="#ffffffff" inset="1,1,1,1" bordersize="1" bordercolor="#FFB1B5BC" borderround="12">
+        <!-- 顶部标题+关闭按钮 -->
+        <Control width="500" height="35">
+          <HorizontalLayout adapttochildsize="true">
+            <Control bkimage="file='img/status/Logo.png'" width="21" height="21" padding="8,8,0,0" />
+            <Label name="lb_title" textid="window_symbol_Label_lb_title" font="font_symbol_8" textcolor="#ff000000" padding="7,9,0,0" autocalcwidth="true" autocalcheight="true" />
+          </HorizontalLayout>
+          <HorizontalLayout anchoralign="right" adapttochildsize="true">
+            <Button name="min" width="35" height="35" visible="false" normalimage="img/symbol/min-default.png" hotimage="img/symbol/min-hover.png" pushedimage="img/symbol/min-check.png"/>
+            <Button name="close" width="35" height="35" normalimage="img/symbol/close-default.png" hotimage="img/symbol/close_hover.png" pushedimage="img/symbol/close_click.png" />
+          </HorizontalLayout>
+        </Control>
+        <Include source="page_symbol.xml" visible="true"/>
+        <Include source="page_search.xml" visible="false"/>
+      </VerticalLayout>
+      <HorizontalLayout padding="12,45,12,0" anchoralign="right" adapttochildsize="true" visible="false">
+        <Edit name="et_search" width="140" height="24" font="font_symbol_7" textcolor="#ff0f0f0f" padding="0,0,10,0" singleline="false" bordercolor="#ffbec3c9" bordersize="1"/>
+        <Button name="btn_search" textid="window_symbol_Button_btn_search" width="40" style="btn_open"/>
+      </HorizontalLayout>
+    </Control>
+</Window>

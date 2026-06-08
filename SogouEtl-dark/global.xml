@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Global>
+    <!-- 符号大全 -->
+    <Style name="btn_open" font="font_symbol_7" textcolor="#ff000000" height="24" bkcolor="#FFE5E9ED" hotimage="file='img/symbol/btn_open_hover.png'" pushedimage="file='img/symbol/btn_open_click.png'" disabledimage="file='img/symbol/btn_open_disable.png'"/>
+    <Style name="lable_symbol" font="font_symbol_8" textcolor="#ff000000" bordersize="1" bordercolor="#FFDEE2E6" width="29" height="29" align="center" hotbkcolor="#FFffd2c2"/>
+    <Style name="lable_symbol_history" font="font_symbol_8" textcolor="#ff000000" bordersize="1" bordercolor="#FFDEE2E6" width="26" height="26" align="center" hotbkcolor="#FFffd2c2"/>
+    <Style name="left_option_symbol" height="24" font="font_symbol_6" textcolor="#ff000000" selectedtextcolor="#ffffffff" hotbkcolor="#FFffd2c2" selectedbkcolor="#ffff7846" align="center" group="left_option" bindtablayoutname="tab_page"/>
+    <Style name="scrolltype" width="4" showbutton1="false" showbutton2="false"/>
+
+
+    <Font name="18" facename="main_font" size="18"/>
+    <Style name="list_punc" bkimage="file='img/virtualkeyboard/pad_key_1.png' corner='30,30,30,30'" inset="12,12,12,24" childvpadding="13" sliderenable="true" vscrollbar="true" vscrollbarshow="false"/>
+
+    <Style name="container_toast" height="138" bkimage="file='img/virtualkeyboard/pad_key_1.png' corner='30,30,30,30'" inset="12,9,12,14"/>
+    <Style name="key_toast" width="108" font="36" textcolor="#ff36373b" group="group_toast_btns" hottextcolor="#ffffffff" selectedimage="file='img/virtualkeyboard/pad_key_1_press_l.png' corner='20,30,20,30'"/>
+
+    <Style name="key_top" font="16" textcolor="#ffaeb0af" textpadding="0,12,0,0" align="center,top"/>
+    <Style name="key_ltop" font="28" textcolor="#ffaeb0af" align="left,top"/>
+    <Style name="key_rtop" font="28" textcolor="#ffaeb0af" align="right,top"/>
+    <Style name="key_lbottom" font="28" textcolor="#ffaeb0af" align="left,bottom"/>
+    <Style name="key_rbottom" font="28" textcolor="#ffaeb0af" align="right,bottom"/>
+    <Style name="key_button" font="36" textcolor="#ff36373b" toptextstyle="key_top" normalimage="file='img/virtualkeyboard/pad_key_1.png' corner='30,30,30,30'" pushedimage="file='img/virtualkeyboard/pad_key_1_press.png' corner='30,30,30,30'" endxmlstyle="true"/>
+    <Style name="func_button" font="36" textcolor="#ff36373b" normalimage="file='img/virtualkeyboard/pad_key_2.png' corner='30,30,30,30'" pushedimage="file='img/virtualkeyboard/pad_key_2_press.png' corner='30,30,30,30'"/>
+    <Style name="key_button_16key" normalimage="file='img/virtualkeyboard/pad_16key.png' corner='20,20,20,20'" pushedimage="file='img/virtualkeyboard/pad_16key_press.png' corner='20,20,20,20'"/>
+    <Style name="func_button_16key" normalimage="file='img/virtualkeyboard/pad_16key2.png' corner='20,20,20,20'" pushedimage="file='img/virtualkeyboard/pad_16key2_press.png' corner='20,20,20,20'"
+            selectedtextcolor="#fffd6a35" selectedbkcolor="#1a5f729d"/>    
+    <Style name="list_item" font="switch" textcolor="#ff36373b" selectedtextcolor="#FFFD6A35" height="80" pushedimage="file='img/virtualkeyboard/pad_key_press.png' corner='6,6,6,6'" selectedimage="file='img/virtualkeyboard/pad_key_press.png' corner='6,6,6,6'"/>
+    <Style name="list_item_punc" font="switch" textcolor="#ff36373b" height="80" pushedimage="file='img/virtualkeyboard/pad_key_press.png' corner='6,6,6,6'"/>
+
+    <Style name="key_space" foreimage="file='img/virtualkeyboard/pad_space.png' size='98,98'" style="key_button"/>
+    <Style name="key_rare_tip" controlname="btn_rare_tip" foreimage="file='img/virtualkeyboard/raretip_btn_open.png' size='298,78'" style="func_button"/>
+    <Style name="key_zhong" controlname="btn_zhong" foreimage="file='img/virtualkeyboard/pad_zhong.png' size='98,98'" style="func_button"/>
+    <Style name="key_english" foreimage="file='img/virtualkeyboard/pad_english.png' size='98,98'" disabledforeimage="file='img/virtualkeyboard/pad_english_disable.png' size='98,98'" style="func_button"/>
+    <Style name="key_delete" foreimage="file='img/virtualkeyboard/pad_delete.png' size='98,98'" style="func_button"/>
+    <Style name="key_enter" foreimage="file='img/virtualkeyboard/pad_enter.png' size='98,98'" style="func_button"/>
+    <Style name="key_handinput_half" foreimage="file='img/virtualkeyboard/pad_handinput_half.png' size='120,98'" style="func_button"/>
+    <Style name="key_handinput_full" foreimage="file='img/virtualkeyboard/pad_handinput_full.png' size='120,98'" style="func_button"/>
+    <Style name="key_123" textid="global_Style_key_123" bindtablayoutname="tab_keyboard" bindtabindex="7" style="func_button"/>
+    <Style name="key_symbol" textid="global_Style_key_symbol" bindtablayoutname="tab_keyboard" bindtabindex="9" style="func_button"/>
+    <Style name="key_shift" textid="global_Style_key_shift" style="func_button" selectedtextcolor="#ffffffff" selectedimage="file='img/virtualkeyboard/pad_key_1_press_l.png' corner='20,30,20,30'"/> <!-- 小写字母 -->
+    <Style name="key_word" foreimage="file='img/virtualkeyboard/pad_word.png' size='98,98'" style="func_button" 
+    disabledforeimage="file='img/virtualkeyboard/pad_word_disable.png' size='98,98'" selectedforeimage="file='img/virtualkeyboard/pad_word_selected.png' size='98,98'"
+    disabledimage="file='img/virtualkeyboard/pad_key_1_press_l_disable.png' corner='20,30,20,30'" selectedimage="file='img/virtualkeyboard/pad_key_1_press_l.png' corner='20,30,20,30'"/>
+
+    <!-- 键盘切换页 button -->
+    <Style name="switch" font="switch" align="bottom" textpadding="0,0,0,21" mousechild="false" normalimage="file='img/virtualkeyboard/switch_bk.png' corner='20,20,20,20'" 
+    pushedimage="file='img/virtualkeyboard/switch_bk_click.png' corner='20,20,20,20'" 
+    textcolor="#ff777777" pushedtextcolor="#ffffffff" selectedtextcolor="#ffff6a33" selectedpushedtextcolor="#ffffffff" group="keyboard_switch"/>
+    <Style name="switchtop" anchoralign="center,top" useparentstate="true" width="136" height="136" usesmallescale="true"/>
+    <!-- pc切换页 button -->
+    <Style name="switch_status" style="switch" font="14" width="112" height="75" textpadding="0,0,0,14" normalimage="file='img/virtualkeyboard/pad_key_1.png' corner='20,20,20,20'" pushedimage="file='img/virtualkeyboard/pad_key_1_press_l.png' corner='20,20,20,20'"/>
+    <Style name="switchtop_status" anchoralign="center,top" padding="0,5,0,0" useparentstate="true" width="42" height="42" usesmallescale="true"/>
+    
+    <!-- symbol页 button -->
+    <Style name="sym_key_button" font="symbol" 
+    textcolor="#ff36373b" pushedtextcolor="#ffffffff"
+    bordersize="1" bordercolor="#ffe5e5e5" focusbordersize="2" focusbordercolor="#80FF0000"
+    normalimage="file='img/virtualkeyboard/pad_key_3.png' corner='10,10,10,10'" 
+    pushedimage="file='img/virtualkeyboard/pad_key_3_press.png' corner='10,10,10,10'"/>
+    <Style name="sym_func_button" focusbordersize="2" focusbordercolor="#80FF0000" font="symbol" textcolor="#ff36373b" bordersize="1" bordercolor="#ffcdcdd4" normalimage="file='img/virtualkeyboard/pad_key_4.png' corner='10,10,10,10'" pushedimage="file='img/virtualkeyboard/pad_key_4_press.png' corner='10,10,10,10'"/>
+    <Style name="sym_key_up" foreimage="file='img/virtualkeyboard/pad_sym_up.png' size='98,98'" disabledforeimage="file='img/virtualkeyboard/pad_sym_up_disable.png' size='98,98'" style="sym_func_button"/>
+    <Style name="sym_key_down" foreimage="file='img/virtualkeyboard/pad_sym_down.png' size='98,98'" disabledforeimage="file='img/virtualkeyboard/pad_sym_down_disable.png' size='98,98'" style="sym_func_button"/>
+    <Style name="sym_key_lock" foreimage="file='img/virtualkeyboard/pad_sym_lock.png' size='98,98'" selectedforeimage="file='img/virtualkeyboard/pad_sym_unlock.png' size='98,98'" style="sym_func_button"/>
+    <Style name="sym_option" focusbordersize="2" focusbordercolor="#80FF0000" width="301" group="sym_category" bindtablayoutname="tab_symbols_page" style="sym_func_button" selectedimage="file='img/virtualkeyboard/pad_key_4_press.png' corner='10,10,10,10'" />
+
+    <!-- 手写控件 -->
+    <Style name="handinput_half" inkcolor="#ffaaaaaa" inkwidth="6" speed="1600" height="390" bkimage="file='img/virtualkeyboard/pad_key_1.png' corner='30,30,30,30'" cliprect="6,6,6,6"/>
+    <Style name="handinput_full" inkcolor="#ffaaaaaa" inkwidth="6" speed="1600" height="390" bkcolor="#33555555" cliprect="6,6,6,6"/>
+
+    <!-- 候选 -->
+    <Style name="cand_item" autocalcwidth="true" textpadding="28,0,30,0" minwidth="178" userdata="canditem" sliderandselected="true" font="cand" textcolor="#ff36373a" selectedtextcolor="#fffd6a35" selectedbkcolor="#1a5f729d" pushedbkcolor="#1a5f729d"/>
+    <Style name="morecand_item" font="36" userdata="more_canditem" autocalcwidth="true" textpadding="28,0,30,0" ellipsis="2" align="vcenter" textcolor="#ff36373b" pushedtextcolor="#ffffffff" bordersize="1" bordercolor="#ffe5e5e5" normalimage="file='img/virtualkeyboard/pad_key_3.png' corner='10,10,10,10'" pushedimage="file='img/virtualkeyboard/pad_key_3_press.png' corner='10,10,10,10'"/>
+
+    <!-- pc 候选 -->
+    <Style name="pc_cand_item" autocalcwidth="true" autocalcheight="true" align="vcenter" font="18" group="group_pc_canditem" textcolor="#ff0083e4" hottextcolor="#ff00ffff" pushedtextcolor="#ff00ffff" selectedtextcolor="#ff00ffff" pushedbkcolor="#ff000000"/>
+    <Style name="pc_cand_pinyin" style="pc_cand_item" group="group_pc_cand_pinyin" textpadding="10,0,10,0"/>
+
+    <!-- 多语言按钮 -->
+    <Style name="key_multi" style="key_button" font="26" textpadding="0,30,0,0"/>
+    <Style name="key_multi_func" style="func_button" font="26"/>
+    <Style name="key_opt_multi_func" style="func_button" font="26" selectedtextcolor="#ffffffff" selectedimage="file='img/virtualkeyboard/pad_key_1_press_l.png' corner='20,30,20,30'"/>
+    <Style name="scroll" width="1" bkcolor="#ffff0000" showbutton1="false" showbutton2="false"/>
+    <Style name="list_menu" bkimage="file='img/virtualkeyboard/pad_key_1.png' corner='30,30,30,30'" visible="false" resetscrollpos="false" inset="12,8,12,8" width="324" height="400" itemfont="20" itemalign="center" itemsize="300,50" itemselectedtextcolor="#ffff0000" vscrollbarstyle="scroll" sliderenable="true"/>
+</Global>

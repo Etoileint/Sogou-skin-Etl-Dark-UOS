@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <TabLayout name="tab_toolbar" height="126" bkcolor="#ff2d2d2d" selectedid="0">
+        <HorizontalLayout inset="80,0,80,0" childpadding="90">
+            <ButtonBase width="78" normalimage="file='img/virtualkeyboard/kb_toolbars_logo.png' size='78,78'" pushedimage="file='img/virtualkeyboard/kb_toolbars_logo_press.png' size='78,78'"/>
+            <ButtonBase width="78" visible="false" normalimage="file='img/virtualkeyboard/kb_toolbars_speech.png' size='78,78'" pushedimage="file='img/virtualkeyboard/kb_toolbars_speech_press.png' size='78,78'"/>
+            <ButtonBase width="78" name="btn_switch" normalimage="file='img/virtualkeyboard/kb_toolbars_keyboard.png' size='78,78'" pushedimage="file='img/virtualkeyboard/kb_toolbars_keyboard_press.png' size='78,78'"/>
+            <Control/>
+            <ButtonBase width="78" name="btn_hide" normalimage="file='img/virtualkeyboard/kb_toolbars_hide.png' size='78,78'" pushedimage="file='img/virtualkeyboard/kb_toolbars_hide_press.png' size='78,78'"/>
+        </HorizontalLayout>
+
+        <HorizontalLayout>
+            <HorizontalLayout name="cand" sliderenable="true" sliderstopslowdown="true" resetscrollpos="false"/>
+            <Control width="1" bkimage="file='img/virtualkeyboard/split.png' size='1,78'"/>
+            <CustomKey name="btn_morecand_show" width="78" bindtablayoutname="tab_keyboard" bindtabindex="10" padding="81,0,80,0" foreimage="file='img/virtualkeyboard/morecand.png' size='78,78'"/>
+            <Control name="btn_close_cand_left" width="81" visible="false"/>
+            <ButtonBase name="btn_close_cand" width="78" padding="0,0,80,0" visible="false" normalimage="file='img/virtualkeyboard/kb_toolbars_close_cand.png' size='78,78'" pushedimage="file='img/virtualkeyboard/kb_toolbars_close_cand_press.png' size='78,78'"/>
+        </HorizontalLayout>
+    </TabLayout>
+</Window>

@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <TabLayout bkimage="file='img/virtualkeyboard/raretip_bg.png' corner='30,30,30,30'">
+		<!-- 第一页面 -->
+		<VerticalLayout inset="0,21,0,83">
+			<HorizontalLayout height="59">
+				<Control/>
+				<Button textid="page_rare_tip_Button_btn_raretip_close" name="btn_raretip_close" width="142" font="22" textcolor="#FFFFFFFF"
+				 normalimage="file='img/virtualkeyboard/raretip_btn_close_n.png' size='142,59'"
+				 hotimage="file='img/virtualkeyboard/raretip_btn_close_h.png' size='142,59'"
+				 pushedimage="file='img/virtualkeyboard/raretip_btn_close_d.png' size='142,59'"/>
+				 <Control width="39"/>
+			</HorizontalLayout>
+			<Control height="77"/>
+			<HorizontalLayout inset="0,0,0,0" childpadding="114">
+				<Control/>
+				<!-- 卡片-->
+				<HorizontalLayout inset="33,0,26,0" childpadding="32" width="650" height="275" bkimage="file='img/virtualkeyboard/raretip_card_bd.png' corner='30,30,30,30'">
+					<VerticalLayout inset="0,33,0,0">
+						<HorizontalLayout height="67" childpadding="7">
+							<Label textid="page_rare_tip_Label_1" font="30" width="45" height="45" align="center|top" textpadding="0,-7,0,0" bkcolor="#FFFF6A33" textcolor="#FFFFFFFF"/>
+							<Label textid="page_rare_tip_Label_2" font="32" align="left|top" textcolor="#FF53565C"/>
+						</HorizontalLayout>
+						<Label textid="page_rare_tip_Label_3" font="16" align="left|top" textcolor="#FF53565C" singleline="false"/>
+					</VerticalLayout>
+					<VerticalLayout width="190" childpadding="9" inset="0,0,0,26">
+						<Label textid="page_rare_tip_Label_4" align="vcenter" font="24" textcolor="#FFFF6A33"/>
+						<Label textid="page_rare_tip_Label_5" height="190" font="80" textcolor="#FFFF6A33" bkimage="file='img/virtualkeyboard/raretip_mi.png' size='190,190'"/>
+					</VerticalLayout>
+				</HorizontalLayout>
+				<!-- 卡片-->
+				<HorizontalLayout inset="33,0,26,0" childpadding="32" width="650" height="275" bkimage="file='img/virtualkeyboard/raretip_card_bd.png' corner='30,30,30,30'">
+					<VerticalLayout inset="0,33,0,0">
+						<HorizontalLayout height="67" childpadding="7">
+							<Label textid="page_rare_tip_Label_6" font="30" width="45" height="45" align="center|top" textpadding="0,-7,0,0" bkcolor="#FFFF6A33" textcolor="#FFFFFFFF"/>
+							<Label textid="page_rare_tip_Label_7" font="32" align="left|top" textcolor="#FF53565C"/>
+						</HorizontalLayout>
+						<Label textid="page_rare_tip_Label_8" font="16" align="left|top" textcolor="#FF53565C" singleline="false"/>
+					</VerticalLayout>
+					<VerticalLayout width="190" childpadding="9" inset="0,0,0,26">
+						<Label textid="page_rare_tip_Label_9" align="vcenter" font="24" textcolor="#FFFF6A33"/>
+						<Label textid="page_rare_tip_Label_10" height="190" font="80" textcolor="#FFFF6A33" bkimage="file='img/virtualkeyboard/raretip_mi.png' size='190,190'"/>
+					</VerticalLayout>
+				</HorizontalLayout>
+				<Control/>
+			</HorizontalLayout>
+			<Control height="40"/>
+			<HorizontalLayout height="59">
+				<Control/>
+				<Button textid="page_rare_tip_Button_btn_up_rare_tip" name="btn_up_rare_tip" width="227" font="20" disabledtextcolor="#FFFFFFFF"
+				 enabled="false" disabledimage="file='img/virtualkeyboard/raretip_btn_disable.png' size='227,59'"/>
+				<Control width="114"/>
+				<Button text="下一页 >" name="btn_next_rare_tip" width="227" font="20" textcolor="#FFFFFFFF"
+				 normalimage="file='img/virtualkeyboard/raretip_btn_n.png' size='227,59'"
+				 hotimage="file='img/virtualkeyboard/raretip_btn_h.png' size='227,59'"
+				 pushedimage="file='img/virtualkeyboard/raretip_btn_d.png' size='227,59'"/>
+				<Control/>
+			</HorizontalLayout>
+		</VerticalLayout>
+
+		<!-- 第二页面 -->
+		<VerticalLayout inset="0,21,0,83">
+			<HorizontalLayout height="59">
+				<Control/>
+				<Button textid="page_rare_tip_Button_btn_raretip_close" name="btn_raretip_close" width="142" font="22" textcolor="#FFFFFFFF"
+				 normalimage="file='img/virtualkeyboard/raretip_btn_close_n.png' size='142,59'"
+				 hotimage="file='img/virtualkeyboard/raretip_btn_close_h.png' size='142,59'"
+				 pushedimage="file='img/virtualkeyboard/raretip_btn_close_d.png' size='142,59'"/>
+				 <Control width="39"/>
+			</HorizontalLayout>
+			<Control height="77"/>
+			<HorizontalLayout inset="0,0,0,0" childpadding="114">
+				<Control/>
+				<!-- 卡片-->
+				<HorizontalLayout inset="33,0,26,0" childpadding="32" width="650" height="275" bkimage="file='img/virtualkeyboard/raretip_card_bd.png' corner='30,30,30,30'">
+					<VerticalLayout inset="0,33,0,0">
+						<HorizontalLayout height="67" childpadding="7">
+							<Label textid="page_rare_tip_Label_11" font="30" width="45" height="45" align="center|top" textpadding="0,-7,0,0" bkcolor="#FFFF6A33" textcolor="#FFFFFFFF"/>
+							<Label textid="page_rare_tip_Label_12" font="32" align="left|top" textcolor="#FF53565C"/>
+						</HorizontalLayout>
+						<Label textid="page_rare_tip_Label_13" font="16" align="left|top" textcolor="#FF53565C" singleline="false"/>
+					</VerticalLayout>
+					<VerticalLayout width="190" childpadding="9" inset="0,0,0,26">
+						<Label textid="page_rare_tip_Label_14" align="vcenter" font="24" textcolor="#FFFF6A33"/>
+						<Label textid="page_rare_tip_Label_15" height="190" font="80" textcolor="#FFFF6A33" bkimage="file='img/virtualkeyboard/raretip_mi.png' size='190,190'"/>
+					</VerticalLayout>
+				</HorizontalLayout>
+				<!-- 卡片-->
+				<HorizontalLayout inset="33,0,26,0" childpadding="32" width="650" height="275" bkimage="file='img/virtualkeyboard/raretip_card_bd.png' corner='30,30,30,30'">
+					<VerticalLayout inset="0,33,0,0">
+						<HorizontalLayout height="67" childpadding="7">
+							<Label textid="page_rare_tip_Label_16" font="30" width="45" height="45" align="center|top" textpadding="0,-7,0,0" bkcolor="#FFFF6A33" textcolor="#FFFFFFFF"/>
+							<Label textid="page_rare_tip_Label_17" font="32" align="left|top" textcolor="#FF53565C"/>
+						</HorizontalLayout>
+						<Label textid="page_rare_tip_Label_18" font="16" align="left|top" textcolor="#FF53565C" singleline="false"/>
+					</VerticalLayout>
+					<VerticalLayout width="190" childpadding="9" inset="0,0,0,26">
+						<Label textid="page_rare_tip_Label_19" align="vcenter" font="24" textcolor="#FFFF6A33"/>
+						<Label textid="page_rare_tip_Label_20" height="190" font="80" textcolor="#FFFF6A33" bkimage="file='img/virtualkeyboard/raretip_mi.png' size='190,190'"/>
+					</VerticalLayout>
+				</HorizontalLayout>
+				<Control/>
+			</HorizontalLayout>
+			<Control height="40"/>
+			<HorizontalLayout height="59">
+				<Control/>
+				<Button textid="page_rare_tip_Button_btn_up_rare_tip" name="btn_up_rare_tip" width="227" font="20" textcolor="#FFFFFFFF"
+				 normalimage="file='img/virtualkeyboard/raretip_btn_n.png' size='227,59'"
+				 hotimage="file='img/virtualkeyboard/raretip_btn_h.png' size='227,59'"
+				 pushedimage="file='img/virtualkeyboard/raretip_btn_d.png' size='227,59'"/>
+				<Control width="114"/>
+				<Button text="下一页 >" name="btn_next_rare_tip" width="227" font="20" textcolor="#FFFFFFFF"
+				 normalimage="file='img/virtualkeyboard/raretip_btn_n.png' size='227,59'"
+				 hotimage="file='img/virtualkeyboard/raretip_btn_h.png' size='227,59'"
+				 pushedimage="file='img/virtualkeyboard/raretip_btn_d.png' size='227,59'"/>
+				<Control/>
+			</HorizontalLayout>
+		</VerticalLayout>
+
+		<!-- 第三页面 -->
+		<VerticalLayout inset="0,21,0,83">
+			<HorizontalLayout height="59">
+			</HorizontalLayout>
+			<Control height="77"/>
+			<HorizontalLayout inset="0,0,0,0" childpadding="114">
+				<Control/>
+				<!-- 卡片-->
+				<HorizontalLayout inset="33,0,26,0" childpadding="32" width="650" height="275" bkimage="file='img/virtualkeyboard/raretip_card_bd.png' corner='30,30,30,30'">
+					<VerticalLayout inset="0,33,0,0">
+						<HorizontalLayout height="67" childpadding="7">
+							<Label textid="page_rare_tip_Label_21" font="30" width="45" height="45" align="center|top" textpadding="0,-7,0,0" bkcolor="#FFFF6A33" textcolor="#FFFFFFFF"/>
+							<Label textid="page_rare_tip_Label_22" font="32" align="left|top" textcolor="#FF53565C"/>
+						</HorizontalLayout>
+						<Label textid="page_rare_tip_Label_23" font="16" align="left|top" textcolor="#FF53565C" singleline="false"/>
+					</VerticalLayout>
+					<VerticalLayout width="190" childpadding="9" inset="0,0,0,26">
+						<Label textid="page_rare_tip_Label_24" align="vcenter" font="24" textcolor="#FFFF6A33"/>
+						<Label textid="page_rare_tip_Label_25" height="190" font="80" textcolor="#FFFF6A33" bkimage="file='img/virtualkeyboard/raretip_mi.png' size='190,190'"/>
+					</VerticalLayout>
+				</HorizontalLayout>
+				<!-- 卡片-->
+				<HorizontalLayout inset="33,0,26,0" childpadding="32" width="650" height="275" bkimage="file='img/virtualkeyboard/raretip_card_bd.png' corner='30,30,30,30'">
+					<VerticalLayout inset="0,33,0,0">
+						<HorizontalLayout height="67" childpadding="7">
+							<Label textid="page_rare_tip_Label_26" font="30" width="45" height="45" align="center|top" textpadding="0,-7,0,0" bkcolor="#FFFF6A33" textcolor="#FFFFFFFF"/>
+							<Label textid="page_rare_tip_Label_27" font="32" align="left|top" textcolor="#FF53565C"/>
+						</HorizontalLayout>
+						<Label textid="page_rare_tip_Label_28" font="16" align="left|top" textcolor="#FF53565C" singleline="false"/>
+					</VerticalLayout>
+					<VerticalLayout width="190" childpadding="9" inset="0,0,0,26">
+						<Label textid="page_rare_tip_Label_29" align="vcenter" font="24" textcolor="#FFFF6A33"/>
+						<Label textid="page_rare_tip_Label_30" height="190" font="80" textcolor="#FFFF6A33" bkimage="file='img/virtualkeyboard/raretip_mi.png' size='190,190'"/>
+					</VerticalLayout>
+				</HorizontalLayout>
+				<Control/>
+			</HorizontalLayout>
+			<Control height="40"/>
+			<HorizontalLayout height="59">
+				<Control/>
+				<Button textid="page_rare_tip_Button_btn_up_rare_tip" name="btn_up_rare_tip" width="227" font="20" textcolor="#FFFFFFFF"
+				 normalimage="file='img/virtualkeyboard/raretip_btn_n.png' size='227,59'"
+				 hotimage="file='img/virtualkeyboard/raretip_btn_h.png' size='227,59'"
+				 pushedimage="file='img/virtualkeyboard/raretip_btn_d.png' size='227,59'"/>
+				<Control width="114"/>
+				<Button textid="page_rare_tip_Button_btn_raretip_close_1" name="btn_raretip_close" width="227" font="20" textcolor="#FFFFFFFF"
+				 normalimage="file='img/virtualkeyboard/raretip_btn_n.png' size='227,59'"
+				 hotimage="file='img/virtualkeyboard/raretip_btn_h.png' size='227,59'"
+				 pushedimage="file='img/virtualkeyboard/raretip_btn_d.png' size='227,59'"/>
+				<Control/>
+			</HorizontalLayout>
+		</VerticalLayout>
+    </TabLayout>
+</Window>

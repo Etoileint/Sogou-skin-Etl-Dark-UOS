@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <VerticalLayout name="pinyinlist" style="list_punc">
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+        <OptionBase style="list_item" group="pinyin_lists"/>
+    </VerticalLayout>
+</Window>

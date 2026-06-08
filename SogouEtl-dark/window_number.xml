@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="1277,960" caption="0,0,-1,-1">
+    <Font name="36" facename="cesi_name_font" size="48"/>
+    <HorizontalLayout bkcolor="#ff2d2d2d" childpadding="5" inset="10,10,10,10">
+        <VerticalLayout childpadding="12">
+            <TileLayout columns="3" rows="3" childpadding="5" childvpadding="12">
+                <ButtonKey textid="window_number_ButtonKey_1" enginecode="#61" style="key_button"/>
+                <ButtonKey textid="window_number_ButtonKey_2" enginecode="#62" style="key_button"/>
+                <ButtonKey textid="window_number_ButtonKey_3" enginecode="#63" style="key_button"/>
+                <ButtonKey textid="window_number_ButtonKey_4" enginecode="#64" style="key_button"/>
+                <ButtonKey textid="window_number_ButtonKey_5" enginecode="#65" style="key_button"/>
+                <ButtonKey textid="window_number_ButtonKey_6" enginecode="#66" style="key_button"/>
+                <ButtonKey textid="window_number_ButtonKey_7" enginecode="#67" style="key_button"/>
+                <ButtonKey textid="window_number_ButtonKey_8" enginecode="#68" style="key_button"/>
+                <ButtonKey textid="window_number_ButtonKey_9" enginecode="#69" style="key_button"/>
+            </TileLayout>
+            <HorizontalLayout height="226" childpadding="5">
+                <ButtonKey textid="window_number_ButtonKey_10" enginecode="#60" style="key_button"/>
+                <ButtonKey textid="window_number_ButtonKey_11" enginecode="#be" style="key_button"/>
+            </HorizontalLayout>
+        </VerticalLayout>
+        <VerticalLayout childpadding="12" width="282">
+            <ButtonKey textid="window_number_ButtonKey_12" enginecode="#08" style="func_button" height="226"/>
+            <ButtonKey textid="window_number_ButtonKey_13" enginecode="#0D" style="func_button"/>
+            <ButtonKey name="close" textid="window_number_ButtonKey_close" style="func_button" height="226"/>
+        </VerticalLayout>
+    </HorizontalLayout>
+</Window>
