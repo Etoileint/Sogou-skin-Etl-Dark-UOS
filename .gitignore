@@ -1,0 +1,4 @@
+SogouClassic/
+SogouEtl-dark_backup/
+*.bak
+.DS_Store
